@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T05:53:44.421515+00:00",
+  "generated_at": "2026-11-28T14:54:32.530474+00:00",
   "date": {
     "day": 28,
     "month": 11,
@@ -16,8 +16,8 @@
     "yatsi": "18:07"
   },
   "weather": {
-    "temp_f": 41,
-    "temp_c": 5,
+    "temp_f": 48,
+    "temp_c": 9,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -53,8 +53,8 @@
         "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 53,
-        "temp_c": 12
+        "temp_f": 52,
+        "temp_c": 11
       },
       {
         "day_tr": "Per",
@@ -68,7 +68,7 @@
   "finance": {
     "usd_try": 50.787,
     "gold_usd": 3650.0,
-    "btc_usd": 59735.525
+    "btc_usd": 59251.205
   },
   "history": {
     "title": "1520: Macellan, adını taşıyan boğazdan geçti",
