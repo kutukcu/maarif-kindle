@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-29T02:54:47.618779+00:00",
+  "generated_at": "2026-11-29T11:22:09.432454+00:00",
   "date": {
-    "day": 28,
+    "day": 29,
     "month": 11,
     "month_tr": "KASIM",
-    "weekday_tr": "CUMARTESİ",
-    "iso": "2026-11-28"
+    "weekday_tr": "PAZAR",
+    "iso": "2026-11-29"
   },
   "prayer_times": {
-    "imsak": "05:38",
-    "gunes": "07:06",
-    "ogle": "11:57",
+    "imsak": "05:39",
+    "gunes": "07:07",
+    "ogle": "11:58",
     "ikindi": "14:30",
     "aksam": "16:48",
     "yatsi": "18:07"
   },
   "weather": {
-    "temp_f": 43,
-    "temp_c": 6,
+    "temp_f": 39,
+    "temp_c": 4,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,29 +25,22 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 59,
-        "temp_c": 15
+        "temp_f": 60,
+        "temp_c": 16
       },
       {
         "day_tr": "Yarın",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 59,
-        "temp_c": 15
-      },
-      {
-        "day_tr": "Pzt",
-        "condition": "heavy_rain",
-        "condition_code": 65,
-        "temp_f": 59,
-        "temp_c": 15
+        "condition": "rain",
+        "condition_code": 63,
+        "temp_f": 58,
+        "temp_c": 14
       },
       {
         "day_tr": "Sal",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 49,
-        "temp_c": 9
+        "temp_f": 50,
+        "temp_c": 10
       },
       {
         "day_tr": "Çar",
@@ -60,23 +53,30 @@
         "day_tr": "Per",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 57,
-        "temp_c": 14
+        "temp_f": 59,
+        "temp_c": 15
+      },
+      {
+        "day_tr": "Cum",
+        "condition": "rain",
+        "condition_code": 80,
+        "temp_f": 52,
+        "temp_c": 11
       }
     ]
   },
   "finance": {
     "usd_try": 50.787,
     "gold_usd": 3650.0,
-    "btc_usd": 59303.455
+    "btc_usd": 58695.665
   },
   "history": {
-    "title": "1520: Macellan, adını taşıyan boğazdan geçti",
+    "title": "1947: BM, Filistin taksim planını kabul etti",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Bir insanı doyurmak istiyorsanız ona balık verin; aç kalmamasını istiyorsanız ona balık tutmayı öğretin.",
+    "text": "Hiç kimse başarı merdivenini elleri cebinde tırmanmamıştır.",
     "author": "Konfüçyüs"
   }
 }
