@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:54:41.788810+00:00",
+  "generated_at": "2026-11-30T23:52:45.829200+00:00",
   "date": {
     "day": 30,
     "month": 11,
@@ -16,17 +16,17 @@
     "yatsi": "18:06"
   },
   "weather": {
-    "temp_f": 51,
-    "temp_c": 11,
-    "condition": "cloud_sun",
-    "condition_code": 2,
+    "temp_f": 46,
+    "temp_c": 8,
+    "condition": "sun",
+    "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
         "condition": "rain",
         "condition_code": 63,
-        "temp_f": 57,
-        "temp_c": 14
+        "temp_f": 59,
+        "temp_c": 15
       },
       {
         "day_tr": "Yarın",
@@ -39,15 +39,15 @@
         "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 53,
+        "temp_f": 54,
         "temp_c": 12
       },
       {
         "day_tr": "Per",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 58,
-        "temp_c": 14
+        "temp_f": 59,
+        "temp_c": 15
       },
       {
         "day_tr": "Cum",
@@ -59,16 +59,16 @@
       {
         "day_tr": "Cmt",
         "condition": "drizzle",
-        "condition_code": 53,
+        "condition_code": 51,
         "temp_f": 62,
         "temp_c": 17
       }
     ]
   },
   "finance": {
-    "usd_try": 50.787,
-    "gold_usd": 3687.649902,
-    "btc_usd": 59622.935
+    "usd_try": 50.812,
+    "gold_usd": 3652.199951,
+    "btc_usd": 59591.305
   },
   "history": {
     "title": "1786: Toskana idam cezasını kaldıran ilk devlet oldu",
