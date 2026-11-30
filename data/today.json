@@ -1,82 +1,82 @@
 {
-  "generated_at": "2026-11-29T19:49:25.639529+00:00",
+  "generated_at": "2026-11-30T10:54:41.788810+00:00",
   "date": {
-    "day": 29,
+    "day": 30,
     "month": 11,
     "month_tr": "KASIM",
-    "weekday_tr": "PAZAR",
-    "iso": "2026-11-29"
+    "weekday_tr": "PAZARTESİ",
+    "iso": "2026-11-30"
   },
   "prayer_times": {
-    "imsak": "05:39",
-    "gunes": "07:07",
+    "imsak": "05:40",
+    "gunes": "07:08",
     "ogle": "11:58",
     "ikindi": "14:30",
     "aksam": "16:48",
-    "yatsi": "18:07"
+    "yatsi": "18:06"
   },
   "weather": {
-    "temp_f": 61,
-    "temp_c": 16,
-    "condition": "cloud",
-    "condition_code": 3,
+    "temp_f": 51,
+    "temp_c": 11,
+    "condition": "cloud_sun",
+    "condition_code": 2,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "drizzle",
-        "condition_code": 53,
-        "temp_f": 62,
-        "temp_c": 17
-      },
-      {
-        "day_tr": "Yarın",
         "condition": "rain",
         "condition_code": 63,
-        "temp_f": 58,
+        "temp_f": 57,
         "temp_c": 14
       },
       {
-        "day_tr": "Sal",
+        "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 49,
-        "temp_c": 9
+        "temp_f": 46,
+        "temp_c": 8
       },
       {
         "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 54,
+        "temp_f": 53,
         "temp_c": 12
       },
       {
         "day_tr": "Per",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 59,
-        "temp_c": 15
+        "temp_f": 58,
+        "temp_c": 14
       },
       {
         "day_tr": "Cum",
-        "condition": "rain",
-        "condition_code": 61,
-        "temp_f": 58,
+        "condition": "drizzle",
+        "condition_code": 53,
+        "temp_f": 57,
         "temp_c": 14
+      },
+      {
+        "day_tr": "Cmt",
+        "condition": "drizzle",
+        "condition_code": 53,
+        "temp_f": 62,
+        "temp_c": 17
       }
     ]
   },
   "finance": {
     "usd_try": 50.787,
-    "gold_usd": 3668.5,
-    "btc_usd": 60361.435
+    "gold_usd": 3687.649902,
+    "btc_usd": 59622.935
   },
   "history": {
-    "title": "1947: BM, Filistin taksim planını kabul etti",
+    "title": "1786: Toskana idam cezasını kaldıran ilk devlet oldu",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Hiç kimse başarı merdivenini elleri cebinde tırmanmamıştır.",
-    "author": "Konfüçyüs"
+    "text": "Kuzum, ayıp mı çalışmak, günah mı yük taşımak? Ayıp: Dilencilik, işlerken el, yürürken ayak.",
+    "author": "Mehmet Akif Ersoy"
   }
 }
