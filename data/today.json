@@ -1,82 +1,82 @@
 {
-  "generated_at": "2026-11-30T23:52:45.829200+00:00",
+  "generated_at": "2026-12-03T15:31:34.579607+00:00",
   "date": {
-    "day": 30,
-    "month": 11,
-    "month_tr": "KASIM",
-    "weekday_tr": "PAZARTESİ",
-    "iso": "2026-11-30"
+    "day": 3,
+    "month": 12,
+    "month_tr": "ARALIK",
+    "weekday_tr": "PERŞEMBE",
+    "iso": "2026-12-03"
   },
   "prayer_times": {
-    "imsak": "05:40",
-    "gunes": "07:08",
-    "ogle": "11:58",
-    "ikindi": "14:30",
-    "aksam": "16:48",
+    "imsak": "05:42",
+    "gunes": "07:11",
+    "ogle": "11:59",
+    "ikindi": "14:29",
+    "aksam": "16:47",
     "yatsi": "18:06"
   },
   "weather": {
-    "temp_f": 46,
-    "temp_c": 8,
-    "condition": "sun",
-    "condition_code": 0,
+    "temp_f": 48,
+    "temp_c": 9,
+    "condition": "cloud_sun",
+    "condition_code": 2,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "rain",
-        "condition_code": 63,
-        "temp_f": 59,
-        "temp_c": 15
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 56,
+        "temp_c": 13
       },
       {
         "day_tr": "Yarın",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 46,
-        "temp_c": 8
-      },
-      {
-        "day_tr": "Çar",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 54,
-        "temp_c": 12
-      },
-      {
-        "day_tr": "Per",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 59,
-        "temp_c": 15
-      },
-      {
-        "day_tr": "Cum",
-        "condition": "drizzle",
-        "condition_code": 53,
+        "condition": "rain",
+        "condition_code": 63,
         "temp_f": 57,
         "temp_c": 14
       },
       {
         "day_tr": "Cmt",
-        "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 62,
+        "condition": "rain",
+        "condition_code": 63,
+        "temp_f": 69,
+        "temp_c": 21
+      },
+      {
+        "day_tr": "Paz",
+        "condition": "rain",
+        "condition_code": 63,
+        "temp_f": 63,
         "temp_c": 17
+      },
+      {
+        "day_tr": "Pzt",
+        "condition": "rain",
+        "condition_code": 81,
+        "temp_f": 65,
+        "temp_c": 18
+      },
+      {
+        "day_tr": "Sal",
+        "condition": "sun",
+        "condition_code": 1,
+        "temp_f": 48,
+        "temp_c": 9
       }
     ]
   },
   "finance": {
-    "usd_try": 50.812,
-    "gold_usd": 3652.199951,
-    "btc_usd": 59591.305
+    "usd_try": 50.883,
+    "gold_usd": 3755.409912,
+    "btc_usd": 53792.78
   },
   "history": {
-    "title": "1786: Toskana idam cezasını kaldıran ilk devlet oldu",
+    "title": "1967: İlk kalp nakli Barnard'ca yapıldı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Kuzum, ayıp mı çalışmak, günah mı yük taşımak? Ayıp: Dilencilik, işlerken el, yürürken ayak.",
-    "author": "Mehmet Akif Ersoy"
+    "text": "Hiç ellerin taşı bana değmez, ille dostun gülü yaralar beni.",
+    "author": "Pir Sultan Abdal"
   }
 }
