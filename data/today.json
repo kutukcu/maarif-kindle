@@ -1,58 +1,51 @@
 {
-  "generated_at": "2026-12-03T15:31:34.579607+00:00",
+  "generated_at": "2026-12-04T08:50:19.658340+00:00",
   "date": {
-    "day": 3,
+    "day": 4,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "PERŞEMBE",
-    "iso": "2026-12-03"
+    "weekday_tr": "CUMA",
+    "iso": "2026-12-04"
   },
   "prayer_times": {
-    "imsak": "05:42",
-    "gunes": "07:11",
-    "ogle": "11:59",
+    "imsak": "05:43",
+    "gunes": "07:12",
+    "ogle": "12:00",
     "ikindi": "14:29",
     "aksam": "16:47",
     "yatsi": "18:06"
   },
   "weather": {
-    "temp_f": 48,
-    "temp_c": 9,
-    "condition": "cloud_sun",
-    "condition_code": 2,
+    "temp_f": 40,
+    "temp_c": 4,
+    "condition": "cloud",
+    "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 56,
-        "temp_c": 13
+        "condition": "drizzle",
+        "condition_code": 55,
+        "temp_f": 59,
+        "temp_c": 15
       },
       {
         "day_tr": "Yarın",
-        "condition": "rain",
-        "condition_code": 63,
-        "temp_f": 57,
-        "temp_c": 14
-      },
-      {
-        "day_tr": "Cmt",
-        "condition": "rain",
-        "condition_code": 63,
-        "temp_f": 69,
-        "temp_c": 21
+        "condition": "drizzle",
+        "condition_code": 55,
+        "temp_f": 65,
+        "temp_c": 18
       },
       {
         "day_tr": "Paz",
-        "condition": "rain",
-        "condition_code": 63,
+        "condition": "drizzle",
+        "condition_code": 51,
         "temp_f": 63,
         "temp_c": 17
       },
       {
         "day_tr": "Pzt",
-        "condition": "rain",
-        "condition_code": 81,
+        "condition": "heavy_rain",
+        "condition_code": 82,
         "temp_f": 65,
         "temp_c": 18
       },
@@ -60,23 +53,30 @@
         "day_tr": "Sal",
         "condition": "sun",
         "condition_code": 1,
-        "temp_f": 48,
-        "temp_c": 9
+        "temp_f": 54,
+        "temp_c": 12
+      },
+      {
+        "day_tr": "Çar",
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 54,
+        "temp_c": 12
       }
     ]
   },
   "finance": {
     "usd_try": 50.883,
-    "gold_usd": 3755.409912,
-    "btc_usd": 53792.78
+    "gold_usd": 3647.959961,
+    "btc_usd": 50546.01
   },
   "history": {
-    "title": "1967: İlk kalp nakli Barnard'ca yapıldı",
+    "title": "1791: The Observer gazetesi yayımlanmaya başladı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Hiç ellerin taşı bana değmez, ille dostun gülü yaralar beni.",
-    "author": "Pir Sultan Abdal"
+    "text": "Her kişi öfkelenir; ancak tam istenilen kişiye, tam zamanında öfkelenmek zordur.",
+    "author": "Aristoteles"
   }
 }
