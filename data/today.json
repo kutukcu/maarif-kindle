@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:39:11.384657+00:00",
+  "generated_at": "2026-12-05T00:29:46.301339+00:00",
   "date": {
     "day": 4,
     "month": 12,
@@ -16,15 +16,15 @@
     "yatsi": "18:06"
   },
   "weather": {
-    "temp_f": 59,
-    "temp_c": 15,
-    "condition": "cloud",
-    "condition_code": 3,
+    "temp_f": 54,
+    "temp_c": 12,
+    "condition": "drizzle",
+    "condition_code": 53,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "rain",
-        "condition_code": 61,
+        "condition": "drizzle",
+        "condition_code": 53,
         "temp_f": 60,
         "temp_c": 16
       },
@@ -38,37 +38,37 @@
       {
         "day_tr": "Paz",
         "condition": "rain",
-        "condition_code": 80,
-        "temp_f": 63,
-        "temp_c": 17
+        "condition_code": 63,
+        "temp_f": 56,
+        "temp_c": 13
       },
       {
         "day_tr": "Pzt",
-        "condition": "heavy_rain",
-        "condition_code": 82,
-        "temp_f": 64,
-        "temp_c": 18
+        "condition": "rain",
+        "condition_code": 63,
+        "temp_f": 62,
+        "temp_c": 17
       },
       {
         "day_tr": "Sal",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 54,
-        "temp_c": 12
+        "temp_f": 49,
+        "temp_c": 9
       },
       {
         "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 53,
-        "temp_c": 12
+        "temp_f": 50,
+        "temp_c": 10
       }
     ]
   },
   "finance": {
     "usd_try": 50.997,
-    "gold_usd": 3763.899902,
-    "btc_usd": 50265.47
+    "gold_usd": 3795.149902,
+    "btc_usd": 45164.91
   },
   "history": {
     "title": "1791: The Observer gazetesi yayımlanmaya başladı",
