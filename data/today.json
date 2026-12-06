@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:01:41.400806+00:00",
+  "generated_at": "2026-12-06T22:34:38.715636+00:00",
   "date": {
     "day": 6,
     "month": 12,
@@ -16,10 +16,10 @@
     "yatsi": "18:06"
   },
   "weather": {
-    "temp_f": 52,
+    "temp_f": 51,
     "temp_c": 11,
-    "condition": "cloud_sun",
-    "condition_code": 2,
+    "condition": "cloud",
+    "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
@@ -30,45 +30,45 @@
       },
       {
         "day_tr": "Yarın",
-        "condition": "rain",
-        "condition_code": 63,
-        "temp_f": 61,
-        "temp_c": 16
+        "condition": "heavy_rain",
+        "condition_code": 65,
+        "temp_f": 59,
+        "temp_c": 15
       },
       {
         "day_tr": "Sal",
-        "condition": "sun",
-        "condition_code": 0,
-        "temp_f": 52,
-        "temp_c": 11
-      },
-      {
-        "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
         "temp_f": 51,
         "temp_c": 11
       },
       {
+        "day_tr": "Çar",
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 49,
+        "temp_c": 9
+      },
+      {
         "day_tr": "Per",
-        "condition": "drizzle",
-        "condition_code": 53,
-        "temp_f": 46,
-        "temp_c": 8
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 49,
+        "temp_c": 9
       },
       {
         "day_tr": "Cum",
         "condition": "drizzle",
         "condition_code": 51,
-        "temp_f": 47,
-        "temp_c": 8
+        "temp_f": 49,
+        "temp_c": 9
       }
     ]
   },
   "finance": {
     "usd_try": 50.997,
     "gold_usd": 3795.149902,
-    "btc_usd": 45964.445
+    "btc_usd": 45960.265
   },
   "history": {
     "title": "1917: Finlandiya, Rusya'dan bağımsızlığını ilan etti",
