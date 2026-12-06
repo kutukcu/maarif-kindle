@@ -1,45 +1,38 @@
 {
-  "generated_at": "2026-12-05T23:43:16.116037+00:00",
+  "generated_at": "2026-12-06T05:21:17.042289+00:00",
   "date": {
-    "day": 5,
+    "day": 6,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "CUMARTESİ",
-    "iso": "2026-12-05"
+    "weekday_tr": "PAZAR",
+    "iso": "2026-12-06"
   },
   "prayer_times": {
-    "imsak": "05:44",
-    "gunes": "07:13",
-    "ogle": "12:00",
+    "imsak": "05:45",
+    "gunes": "07:14",
+    "ogle": "12:01",
     "ikindi": "14:29",
     "aksam": "16:47",
     "yatsi": "18:06"
   },
   "weather": {
-    "temp_f": 60,
-    "temp_c": 16,
-    "condition": "sun",
-    "condition_code": 1,
+    "temp_f": 52,
+    "temp_c": 11,
+    "condition": "cloud",
+    "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "fog",
-        "condition_code": 45,
-        "temp_f": 69,
-        "temp_c": 21
-      },
-      {
-        "day_tr": "Yarın",
         "condition": "rain",
         "condition_code": 63,
         "temp_f": 57,
         "temp_c": 14
       },
       {
-        "day_tr": "Pzt",
-        "condition": "heavy_rain",
-        "condition_code": 65,
-        "temp_f": 64,
+        "day_tr": "Yarın",
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 65,
         "temp_c": 18
       },
       {
@@ -62,21 +55,28 @@
         "condition_code": 53,
         "temp_f": 46,
         "temp_c": 8
+      },
+      {
+        "day_tr": "Cum",
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 46,
+        "temp_c": 8
       }
     ]
   },
   "finance": {
     "usd_try": 50.997,
     "gold_usd": 3795.149902,
-    "btc_usd": 42820.635
+    "btc_usd": 43848.445
   },
   "history": {
-    "title": "1901: Walt Disney doğdu",
+    "title": "1917: Finlandiya, Rusya'dan bağımsızlığını ilan etti",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "İlkelerde uyuşmamış olanlar birbirlerine öğüt veremezler.",
+    "text": "Akıllı insan kimseyle yarışmaz, böylece kimse onunla yarışamaz.",
     "author": "Konfüçyüs"
   }
 }
