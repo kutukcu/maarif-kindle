@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:43:35.426952+00:00",
+  "generated_at": "2026-12-08T03:56:21.951351+00:00",
   "date": {
     "day": 7,
     "month": 12,
@@ -16,10 +16,10 @@
     "yatsi": "18:06"
   },
   "weather": {
-    "temp_f": 61,
-    "temp_c": 16,
+    "temp_f": 41,
+    "temp_c": 5,
     "condition": "sun",
-    "condition_code": 1,
+    "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
@@ -32,43 +32,43 @@
         "day_tr": "Yarın",
         "condition": "sun",
         "condition_code": 0,
-        "temp_f": 48,
+        "temp_f": 49,
         "temp_c": 9
       },
       {
         "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 52,
-        "temp_c": 11
+        "temp_f": 50,
+        "temp_c": 10
       },
       {
         "day_tr": "Per",
-        "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 45,
-        "temp_c": 7
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 49,
+        "temp_c": 9
       },
       {
         "day_tr": "Cum",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 46,
-        "temp_c": 8
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 48,
+        "temp_c": 9
       },
       {
         "day_tr": "Cmt",
-        "condition": "cloud_sun",
-        "condition_code": 2,
-        "temp_f": 48,
+        "condition": "sun",
+        "condition_code": 1,
+        "temp_f": 49,
         "temp_c": 9
       }
     ]
   },
   "finance": {
-    "usd_try": 50.997,
-    "gold_usd": 3766.639893,
-    "btc_usd": 46574.685
+    "usd_try": 51.021,
+    "gold_usd": 3786.439941,
+    "btc_usd": 47009.935
   },
   "history": {
     "title": "1941: Japonya, Pearl Harbor'a saldırdı",
