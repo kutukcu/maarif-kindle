@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:09:33.279581+00:00",
+  "generated_at": "2026-12-09T01:35:38.306195+00:00",
   "date": {
     "day": 8,
     "month": 12,
@@ -16,43 +16,43 @@
     "yatsi": "18:06"
   },
   "weather": {
-    "temp_f": 41,
-    "temp_c": 5,
+    "temp_f": 38,
+    "temp_c": 3,
     "condition": "sun",
-    "condition_code": 0,
+    "condition_code": 1,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 49,
-        "temp_c": 9
-      },
-      {
-        "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
         "temp_f": 52,
         "temp_c": 11
       },
       {
-        "day_tr": "Per",
+        "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
+        "temp_f": 54,
+        "temp_c": 12
+      },
+      {
+        "day_tr": "Per",
+        "condition": "drizzle",
+        "condition_code": 53,
         "temp_f": 50,
         "temp_c": 10
       },
       {
         "day_tr": "Cum",
         "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 46,
+        "condition_code": 53,
+        "temp_f": 47,
         "temp_c": 8
       },
       {
         "day_tr": "Cmt",
-        "condition": "sun",
-        "condition_code": 0,
+        "condition": "cloud_sun",
+        "condition_code": 2,
         "temp_f": 48,
         "temp_c": 9
       },
@@ -60,15 +60,15 @@
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 55,
-        "temp_c": 13
+        "temp_f": 53,
+        "temp_c": 12
       }
     ]
   },
   "finance": {
     "usd_try": 51.036,
-    "gold_usd": 3783.280029,
-    "btc_usd": 46895.315
+    "gold_usd": 3752.189941,
+    "btc_usd": 47485.095
   },
   "history": {
     "title": "1980: Müzisyen John Lennon suikast sonucu öldürüldü",
