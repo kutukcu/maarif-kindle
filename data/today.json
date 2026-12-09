@@ -1,58 +1,51 @@
 {
-  "generated_at": "2026-12-09T01:35:38.306195+00:00",
+  "generated_at": "2026-12-09T14:04:44.479845+00:00",
   "date": {
-    "day": 8,
+    "day": 9,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "SALI",
-    "iso": "2026-12-08"
+    "weekday_tr": "ÇARŞAMBA",
+    "iso": "2026-12-09"
   },
   "prayer_times": {
-    "imsak": "05:46",
+    "imsak": "05:47",
     "gunes": "07:16",
-    "ogle": "12:01",
+    "ogle": "12:02",
     "ikindi": "14:29",
     "aksam": "16:47",
-    "yatsi": "18:06"
+    "yatsi": "18:07"
   },
   "weather": {
-    "temp_f": 38,
+    "temp_f": 37,
     "temp_c": 3,
-    "condition": "sun",
-    "condition_code": 1,
+    "condition": "cloud_sun",
+    "condition_code": 2,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 52,
-        "temp_c": 11
+        "condition": "fog",
+        "condition_code": 45,
+        "temp_f": 53,
+        "temp_c": 12
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 54,
-        "temp_c": 12
-      },
-      {
-        "day_tr": "Per",
-        "condition": "drizzle",
-        "condition_code": 53,
-        "temp_f": 50,
-        "temp_c": 10
+        "temp_f": 49,
+        "temp_c": 9
       },
       {
         "day_tr": "Cum",
         "condition": "drizzle",
-        "condition_code": 53,
-        "temp_f": 47,
-        "temp_c": 8
+        "condition_code": 51,
+        "temp_f": 50,
+        "temp_c": 10
       },
       {
         "day_tr": "Cmt",
-        "condition": "cloud_sun",
-        "condition_code": 2,
+        "condition": "cloud",
+        "condition_code": 3,
         "temp_f": 48,
         "temp_c": 9
       },
@@ -60,23 +53,30 @@
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 53,
-        "temp_c": 12
+        "temp_f": 52,
+        "temp_c": 11
+      },
+      {
+        "day_tr": "Pzt",
+        "condition": "rain",
+        "condition_code": 63,
+        "temp_f": 58,
+        "temp_c": 14
       }
     ]
   },
   "finance": {
     "usd_try": 51.036,
-    "gold_usd": 3752.189941,
-    "btc_usd": 47485.095
+    "gold_usd": 3781.77002,
+    "btc_usd": 49672.695
   },
   "history": {
-    "title": "1980: Müzisyen John Lennon suikast sonucu öldürüldü",
+    "title": "1948: BM Soykırım Sözleşmesi'ni kabul etti",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Haksızlığa uğramak, haksızlık yapmaktan iyidir.",
-    "author": "Sokrates"
+    "text": "Birlikten kuvvet doğar.",
+    "author": "Atasözü"
   }
 }
