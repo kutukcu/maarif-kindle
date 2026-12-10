@@ -1,82 +1,82 @@
 {
-  "generated_at": "2026-12-09T14:04:44.479845+00:00",
+  "generated_at": "2026-12-10T05:24:51.059979+00:00",
   "date": {
-    "day": 9,
+    "day": 10,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "ÇARŞAMBA",
-    "iso": "2026-12-09"
+    "weekday_tr": "PERŞEMBE",
+    "iso": "2026-12-10"
   },
   "prayer_times": {
-    "imsak": "05:47",
-    "gunes": "07:16",
+    "imsak": "05:48",
+    "gunes": "07:17",
     "ogle": "12:02",
-    "ikindi": "14:29",
+    "ikindi": "14:30",
     "aksam": "16:47",
     "yatsi": "18:07"
   },
   "weather": {
-    "temp_f": 37,
-    "temp_c": 3,
-    "condition": "cloud_sun",
-    "condition_code": 2,
+    "temp_f": 39,
+    "temp_c": 4,
+    "condition": "cloud",
+    "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "fog",
-        "condition_code": 45,
+        "condition": "cloud",
+        "condition_code": 3,
         "temp_f": 53,
         "temp_c": 12
       },
       {
         "day_tr": "Yarın",
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 48,
+        "temp_c": 9
+      },
+      {
+        "day_tr": "Cmt",
         "condition": "cloud",
         "condition_code": 3,
         "temp_f": 49,
         "temp_c": 9
       },
       {
-        "day_tr": "Cum",
-        "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 50,
-        "temp_c": 10
-      },
-      {
-        "day_tr": "Cmt",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 48,
-        "temp_c": 9
-      },
-      {
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 52,
-        "temp_c": 11
+        "temp_f": 56,
+        "temp_c": 13
       },
       {
         "day_tr": "Pzt",
         "condition": "rain",
-        "condition_code": 63,
-        "temp_f": 58,
-        "temp_c": 14
+        "condition_code": 80,
+        "temp_f": 61,
+        "temp_c": 16
+      },
+      {
+        "day_tr": "Sal",
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 62,
+        "temp_c": 17
       }
     ]
   },
   "finance": {
-    "usd_try": 51.036,
-    "gold_usd": 3781.77002,
-    "btc_usd": 49672.695
+    "usd_try": 51.073,
+    "gold_usd": 3800.100098,
+    "btc_usd": 48736.215
   },
   "history": {
-    "title": "1948: BM Soykırım Sözleşmesi'ni kabul etti",
+    "title": "1948: BM İnsan Hakları Bildirgesi kabul edildi",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Birlikten kuvvet doğar.",
-    "author": "Atasözü"
+    "text": "Kılıç kimseyi öldürmez, o sadece katilin elindeki bir alettir.",
+    "author": "Seneca"
   }
 }
