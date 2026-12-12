@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-12T04:57:26.567956+00:00",
+  "generated_at": "2026-12-12T20:26:24.042021+00:00",
   "date": {
-    "day": 11,
+    "day": 12,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "CUMA",
-    "iso": "2026-12-11"
+    "weekday_tr": "CUMARTESİ",
+    "iso": "2026-12-12"
   },
   "prayer_times": {
-    "imsak": "05:48",
-    "gunes": "07:18",
+    "imsak": "05:49",
+    "gunes": "07:19",
     "ogle": "12:03",
     "ikindi": "14:30",
     "aksam": "16:47",
     "yatsi": "18:07"
   },
   "weather": {
-    "temp_f": 38,
-    "temp_c": 3,
+    "temp_f": 50,
+    "temp_c": 10,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,18 +25,11 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 50,
-        "temp_c": 10
+        "temp_f": 51,
+        "temp_c": 11
       },
       {
         "day_tr": "Yarın",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 50,
-        "temp_c": 10
-      },
-      {
-        "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
         "temp_f": 57,
@@ -45,22 +38,29 @@
       {
         "day_tr": "Pzt",
         "condition": "rain",
-        "condition_code": 81,
-        "temp_f": 64,
-        "temp_c": 18
+        "condition_code": 63,
+        "temp_f": 62,
+        "temp_c": 17
       },
       {
         "day_tr": "Sal",
-        "condition": "drizzle",
-        "condition_code": 55,
-        "temp_f": 63,
+        "condition": "rain",
+        "condition_code": 80,
+        "temp_f": 62,
         "temp_c": 17
       },
       {
         "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 42,
+        "temp_f": 43,
+        "temp_c": 6
+      },
+      {
+        "day_tr": "Per",
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 43,
         "temp_c": 6
       }
     ]
@@ -68,15 +68,15 @@
   "finance": {
     "usd_try": 51.207,
     "gold_usd": 3731.419922,
-    "btc_usd": 47593.805
+    "btc_usd": 47807.045
   },
   "history": {
-    "title": "1936: VIII. Edward tahttan feragat etti",
+    "title": "1901: Marconi ilk transatlantik radyo sinyalini aldı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Sürekli ikiyüzlülükle azap çekmektense, içtenlikten dolayı hor görülmek daha iyidir.",
-    "author": "Seneca"
+    "text": "Hiç ellerin taşı bana değmez, ille dostun gülü yaralar beni.",
+    "author": "Pir Sultan Abdal"
   }
 }
