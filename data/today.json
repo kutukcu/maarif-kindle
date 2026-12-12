@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:19:52.200501+00:00",
+  "generated_at": "2026-12-12T04:57:26.567956+00:00",
   "date": {
     "day": 11,
     "month": 12,
@@ -25,8 +25,8 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 51,
-        "temp_c": 11
+        "temp_f": 50,
+        "temp_c": 10
       },
       {
         "day_tr": "Yarın",
@@ -39,36 +39,36 @@
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 54,
-        "temp_c": 12
+        "temp_f": 57,
+        "temp_c": 14
       },
       {
         "day_tr": "Pzt",
         "condition": "rain",
         "condition_code": 81,
-        "temp_f": 59,
-        "temp_c": 15
+        "temp_f": 64,
+        "temp_c": 18
       },
       {
         "day_tr": "Sal",
         "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 57,
-        "temp_c": 14
+        "condition_code": 55,
+        "temp_f": 63,
+        "temp_c": 17
       },
       {
         "day_tr": "Çar",
-        "condition": "sun",
-        "condition_code": 0,
-        "temp_f": 43,
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 42,
         "temp_c": 6
       }
     ]
   },
   "finance": {
-    "usd_try": 51.098,
-    "gold_usd": 3733.209961,
-    "btc_usd": 47009.915
+    "usd_try": 51.207,
+    "gold_usd": 3731.419922,
+    "btc_usd": 47593.805
   },
   "history": {
     "title": "1936: VIII. Edward tahttan feragat etti",
