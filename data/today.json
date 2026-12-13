@@ -1,51 +1,44 @@
 {
-  "generated_at": "2026-12-12T20:26:24.042021+00:00",
+  "generated_at": "2026-12-13T08:58:00.539181+00:00",
   "date": {
-    "day": 12,
+    "day": 13,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "CUMARTESİ",
-    "iso": "2026-12-12"
+    "weekday_tr": "PAZAR",
+    "iso": "2026-12-13"
   },
   "prayer_times": {
-    "imsak": "05:49",
-    "gunes": "07:19",
-    "ogle": "12:03",
+    "imsak": "05:50",
+    "gunes": "07:20",
+    "ogle": "12:04",
     "ikindi": "14:30",
-    "aksam": "16:47",
+    "aksam": "16:48",
     "yatsi": "18:07"
   },
   "weather": {
-    "temp_f": 50,
-    "temp_c": 10,
+    "temp_f": 38,
+    "temp_c": 3,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 51,
-        "temp_c": 11
+        "condition": "rain",
+        "condition_code": 61,
+        "temp_f": 56,
+        "temp_c": 13
       },
       {
         "day_tr": "Yarın",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 57,
-        "temp_c": 14
-      },
-      {
-        "day_tr": "Pzt",
-        "condition": "rain",
-        "condition_code": 63,
-        "temp_f": 62,
-        "temp_c": 17
+        "condition": "heavy_rain",
+        "condition_code": 65,
+        "temp_f": 61,
+        "temp_c": 16
       },
       {
         "day_tr": "Sal",
-        "condition": "rain",
-        "condition_code": 80,
+        "condition": "drizzle",
+        "condition_code": 55,
         "temp_f": 62,
         "temp_c": 17
       },
@@ -53,30 +46,37 @@
         "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 43,
-        "temp_c": 6
+        "temp_f": 44,
+        "temp_c": 7
       },
       {
         "day_tr": "Per",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 43,
-        "temp_c": 6
+        "temp_f": 44,
+        "temp_c": 7
+      },
+      {
+        "day_tr": "Cum",
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 47,
+        "temp_c": 8
       }
     ]
   },
   "finance": {
     "usd_try": 51.207,
-    "gold_usd": 3731.419922,
-    "btc_usd": 47807.045
+    "gold_usd": 3731.800049,
+    "btc_usd": 48348.055
   },
   "history": {
-    "title": "1901: Marconi ilk transatlantik radyo sinyalini aldı",
+    "title": "1642: Tasman, Yeni Zelanda'yı keşfetti",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Hiç ellerin taşı bana değmez, ille dostun gülü yaralar beni.",
-    "author": "Pir Sultan Abdal"
+    "text": "Gençler! Cesaretimizi takviye eden sizsiniz. İstikbâl sizsiniz.",
+    "author": "Mustafa Kemal Atatürk"
   }
 }
