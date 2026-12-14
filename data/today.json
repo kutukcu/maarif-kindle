@@ -1,46 +1,39 @@
 {
-  "generated_at": "2026-12-14T00:37:22.721173+00:00",
+  "generated_at": "2026-12-14T15:09:46.296130+00:00",
   "date": {
-    "day": 13,
+    "day": 14,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "PAZAR",
-    "iso": "2026-12-13"
+    "weekday_tr": "PAZARTESİ",
+    "iso": "2026-12-14"
   },
   "prayer_times": {
-    "imsak": "05:50",
+    "imsak": "05:51",
     "gunes": "07:20",
     "ogle": "12:04",
     "ikindi": "14:30",
     "aksam": "16:48",
-    "yatsi": "18:07"
+    "yatsi": "18:08"
   },
   "weather": {
-    "temp_f": 50,
-    "temp_c": 10,
+    "temp_f": 58,
+    "temp_c": 14,
     "condition": "cloud",
     "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 58,
-        "temp_c": 14
+        "condition": "rain",
+        "condition_code": 63,
+        "temp_f": 62,
+        "temp_c": 17
       },
       {
         "day_tr": "Yarın",
         "condition": "rain",
         "condition_code": 63,
-        "temp_f": 63,
-        "temp_c": 17
-      },
-      {
-        "day_tr": "Sal",
-        "condition": "rain",
-        "condition_code": 80,
-        "temp_f": 63,
-        "temp_c": 17
+        "temp_f": 60,
+        "temp_c": 16
       },
       {
         "day_tr": "Çar",
@@ -51,8 +44,8 @@
       },
       {
         "day_tr": "Per",
-        "condition": "drizzle",
-        "condition_code": 51,
+        "condition": "cloud",
+        "condition_code": 3,
         "temp_f": 45,
         "temp_c": 7
       },
@@ -60,23 +53,30 @@
         "day_tr": "Cum",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
+        "temp_f": 46,
         "temp_c": 8
+      },
+      {
+        "day_tr": "Cmt",
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 40,
+        "temp_c": 4
       }
     ]
   },
   "finance": {
-    "usd_try": 51.207,
-    "gold_usd": 3743.879883,
-    "btc_usd": 47774.005
+    "usd_try": 51.231,
+    "gold_usd": 3680.350098,
+    "btc_usd": 46853.965
   },
   "history": {
-    "title": "1642: Tasman, Yeni Zelanda'yı keşfetti",
+    "title": "1911: Amundsen, Güney Kutbu'na ulaştı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Gençler! Cesaretimizi takviye eden sizsiniz. İstikbâl sizsiniz.",
-    "author": "Mustafa Kemal Atatürk"
+    "text": "Her ne ararsan kendinde ara.",
+    "author": "Hacı Bektaş-ı Veli"
   }
 }
