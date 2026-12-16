@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:44:03.456545+00:00",
+  "generated_at": "2026-12-16T23:42:35.611667+00:00",
   "date": {
     "day": 16,
     "month": 12,
@@ -16,10 +16,10 @@
     "yatsi": "18:08"
   },
   "weather": {
-    "temp_f": 42,
-    "temp_c": 6,
-    "condition": "cloud",
-    "condition_code": 3,
+    "temp_f": 36,
+    "temp_c": 2,
+    "condition": "sun",
+    "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
@@ -39,8 +39,8 @@
         "day_tr": "Cum",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 46,
-        "temp_c": 8
+        "temp_f": 45,
+        "temp_c": 7
       },
       {
         "day_tr": "Cmt",
@@ -53,22 +53,22 @@
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 51,
-        "temp_c": 11
+        "temp_f": 49,
+        "temp_c": 9
       },
       {
         "day_tr": "Pzt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 52,
+        "temp_f": 51,
         "temp_c": 11
       }
     ]
   },
   "finance": {
     "usd_try": 51.283,
-    "gold_usd": 3623.52002,
-    "btc_usd": 42904.965
+    "gold_usd": 3668.840088,
+    "btc_usd": 43923.035
   },
   "history": {
     "title": "1773: Boston Çay Partisi yaşandı",
