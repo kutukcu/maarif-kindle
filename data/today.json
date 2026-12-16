@@ -1,46 +1,39 @@
 {
-  "generated_at": "2026-12-15T12:23:45.530639+00:00",
+  "generated_at": "2026-12-16T06:17:09.154333+00:00",
   "date": {
-    "day": 15,
+    "day": 16,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "SALI",
-    "iso": "2026-12-15"
+    "weekday_tr": "ÇARŞAMBA",
+    "iso": "2026-12-16"
   },
   "prayer_times": {
-    "imsak": "05:51",
-    "gunes": "07:21",
+    "imsak": "05:52",
+    "gunes": "07:22",
     "ogle": "12:05",
     "ikindi": "14:31",
-    "aksam": "16:48",
+    "aksam": "16:49",
     "yatsi": "18:08"
   },
   "weather": {
-    "temp_f": 60,
-    "temp_c": 16,
+    "temp_f": 41,
+    "temp_c": 5,
     "condition": "cloud",
     "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "heavy_rain",
-        "condition_code": 65,
-        "temp_f": 64,
-        "temp_c": 18
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 43,
+        "temp_c": 6
       },
       {
         "day_tr": "Yarın",
-        "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 44,
-        "temp_c": 7
-      },
-      {
-        "day_tr": "Per",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 45,
-        "temp_c": 7
+        "temp_f": 43,
+        "temp_c": 6
       },
       {
         "day_tr": "Cum",
@@ -53,30 +46,37 @@
         "day_tr": "Cmt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 43,
-        "temp_c": 6
+        "temp_f": 41,
+        "temp_c": 5
       },
       {
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 43,
-        "temp_c": 6
+        "temp_f": 46,
+        "temp_c": 8
+      },
+      {
+        "day_tr": "Pzt",
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 52,
+        "temp_c": 11
       }
     ]
   },
   "finance": {
-    "usd_try": 51.231,
-    "gold_usd": 3700.280029,
-    "btc_usd": 45458.115
+    "usd_try": 51.25,
+    "gold_usd": 3680.330078,
+    "btc_usd": 44601.675
   },
   "history": {
-    "title": "1791: ABD Haklar Bildirgesi kabul edildi",
+    "title": "1773: Boston Çay Partisi yaşandı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Yüz kişinin içinde aşık, gökte yıldızlar arasındaki ay gibi belli olur.",
-    "author": "Mevlânâ"
+    "text": "Sabredin, her şeyin başı sabırdır.",
+    "author": "Hz. Ebu Bekir"
   }
 }
