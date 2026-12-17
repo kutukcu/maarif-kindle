@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:24:30.179818+00:00",
+  "generated_at": "2026-12-17T17:31:12.825281+00:00",
   "date": {
     "day": 17,
     "month": 12,
@@ -16,8 +16,8 @@
     "yatsi": "18:09"
   },
   "weather": {
-    "temp_f": 27,
-    "temp_c": -3,
+    "temp_f": 41,
+    "temp_c": 5,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,35 +25,35 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 40,
-        "temp_c": 4
+        "temp_f": 42,
+        "temp_c": 6
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
+        "temp_f": 46,
         "temp_c": 8
       },
       {
         "day_tr": "Cmt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 40,
-        "temp_c": 4
+        "temp_f": 41,
+        "temp_c": 5
       },
       {
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
-        "temp_c": 8
+        "temp_f": 48,
+        "temp_c": 9
       },
       {
         "day_tr": "Pzt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 55,
+        "temp_f": 56,
         "temp_c": 13
       },
       {
@@ -66,9 +66,9 @@
     ]
   },
   "finance": {
-    "usd_try": 51.283,
-    "gold_usd": 3673.189941,
-    "btc_usd": 45701.06
+    "usd_try": 51.307,
+    "gold_usd": 3694.149902,
+    "btc_usd": 46205.07
   },
   "history": {
     "title": "1903: Wright Kardeşler ilk motorlu uçuşu yaptı",
