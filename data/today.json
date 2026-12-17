@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-17T04:16:40.748016+00:00",
+  "generated_at": "2026-12-17T11:24:30.179818+00:00",
   "date": {
-    "day": 16,
+    "day": 17,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "ÇARŞAMBA",
-    "iso": "2026-12-16"
+    "weekday_tr": "PERŞEMBE",
+    "iso": "2026-12-17"
   },
   "prayer_times": {
     "imsak": "05:52",
     "gunes": "07:22",
-    "ogle": "12:05",
+    "ogle": "12:06",
     "ikindi": "14:31",
     "aksam": "16:49",
-    "yatsi": "18:08"
+    "yatsi": "18:09"
   },
   "weather": {
-    "temp_f": 32,
-    "temp_c": 0,
+    "temp_f": 27,
+    "temp_c": -3,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,58 +25,58 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 43,
-        "temp_c": 6
+        "temp_f": 40,
+        "temp_c": 4
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 44,
-        "temp_c": 7
-      },
-      {
-        "day_tr": "Cum",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 46,
+        "temp_f": 47,
         "temp_c": 8
       },
       {
         "day_tr": "Cmt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 41,
-        "temp_c": 5
+        "temp_f": 40,
+        "temp_c": 4
       },
       {
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 49,
-        "temp_c": 9
+        "temp_f": 47,
+        "temp_c": 8
       },
       {
         "day_tr": "Pzt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 51,
-        "temp_c": 11
+        "temp_f": 55,
+        "temp_c": 13
+      },
+      {
+        "day_tr": "Sal",
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 53,
+        "temp_c": 12
       }
     ]
   },
   "finance": {
     "usd_try": 51.283,
-    "gold_usd": 3680.949951,
-    "btc_usd": 44963.36
+    "gold_usd": 3673.189941,
+    "btc_usd": 45701.06
   },
   "history": {
-    "title": "1773: Boston Çay Partisi yaşandı",
+    "title": "1903: Wright Kardeşler ilk motorlu uçuşu yaptı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Sabredin, her şeyin başı sabırdır.",
-    "author": "Hz. Ebu Bekir"
+    "text": "Hâkimiyet bilâkaydüşart milletindir.",
+    "author": "Mustafa Kemal Atatürk"
   }
 }
