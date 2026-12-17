@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:31:12.825281+00:00",
+  "generated_at": "2026-12-17T21:42:15.042853+00:00",
   "date": {
     "day": 17,
     "month": 12,
@@ -25,14 +25,14 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 42,
-        "temp_c": 6
+        "temp_f": 45,
+        "temp_c": 7
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 46,
+        "temp_f": 47,
         "temp_c": 8
       },
       {
@@ -67,8 +67,8 @@
   },
   "finance": {
     "usd_try": 51.307,
-    "gold_usd": 3694.149902,
-    "btc_usd": 46205.07
+    "gold_usd": 3694.189941,
+    "btc_usd": 45807.68
   },
   "history": {
     "title": "1903: Wright Kardeşler ilk motorlu uçuşu yaptı",
