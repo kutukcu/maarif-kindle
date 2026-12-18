@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18T01:09:08.940008+00:00",
+  "generated_at": "2026-12-18T07:38:22.234831+00:00",
   "date": {
-    "day": 17,
+    "day": 18,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "PERŞEMBE",
-    "iso": "2026-12-17"
+    "weekday_tr": "CUMA",
+    "iso": "2026-12-18"
   },
   "prayer_times": {
-    "imsak": "05:52",
-    "gunes": "07:22",
+    "imsak": "05:53",
+    "gunes": "07:23",
     "ogle": "12:06",
-    "ikindi": "14:31",
+    "ikindi": "14:32",
     "aksam": "16:49",
     "yatsi": "18:09"
   },
   "weather": {
-    "temp_f": 33,
-    "temp_c": 1,
+    "temp_f": 30,
+    "temp_c": -1,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,36 +25,29 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 45,
-        "temp_c": 7
+        "temp_f": 46,
+        "temp_c": 8
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 46,
-        "temp_c": 8
-      },
-      {
-        "day_tr": "Cmt",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 41,
-        "temp_c": 5
+        "temp_f": 39,
+        "temp_c": 4
       },
       {
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 49,
-        "temp_c": 9
+        "temp_f": 50,
+        "temp_c": 10
       },
       {
         "day_tr": "Pzt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 53,
-        "temp_c": 12
+        "temp_f": 55,
+        "temp_c": 13
       },
       {
         "day_tr": "Sal",
@@ -62,21 +55,28 @@
         "condition_code": 3,
         "temp_f": 54,
         "temp_c": 12
+      },
+      {
+        "day_tr": "Çar",
+        "condition": "drizzle",
+        "condition_code": 53,
+        "temp_f": 59,
+        "temp_c": 15
       }
     ]
   },
   "finance": {
     "usd_try": 51.307,
-    "gold_usd": 3696.560059,
-    "btc_usd": 45226.19
+    "gold_usd": 3670.370117,
+    "btc_usd": 44803.05
   },
   "history": {
-    "title": "1903: Wright Kardeşler ilk motorlu uçuşu yaptı",
+    "title": "1865: ABD'de köleliği kaldıran 13. Ek Madde onaylandı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Hâkimiyet bilâkaydüşart milletindir.",
-    "author": "Mustafa Kemal Atatürk"
+    "text": "Küçük avantajların peşinden koşarken büyük başarılardan olabilirsiniz.",
+    "author": "Konfüçyüs"
   }
 }
