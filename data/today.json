@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:42:15.042853+00:00",
+  "generated_at": "2026-12-18T01:09:08.940008+00:00",
   "date": {
     "day": 17,
     "month": 12,
@@ -16,8 +16,8 @@
     "yatsi": "18:09"
   },
   "weather": {
-    "temp_f": 41,
-    "temp_c": 5,
+    "temp_f": 33,
+    "temp_c": 1,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -32,7 +32,7 @@
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
+        "temp_f": 46,
         "temp_c": 8
       },
       {
@@ -46,29 +46,29 @@
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 48,
+        "temp_f": 49,
         "temp_c": 9
       },
       {
         "day_tr": "Pzt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 56,
-        "temp_c": 13
+        "temp_f": 53,
+        "temp_c": 12
       },
       {
         "day_tr": "Sal",
-        "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 53,
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 54,
         "temp_c": 12
       }
     ]
   },
   "finance": {
     "usd_try": 51.307,
-    "gold_usd": 3694.189941,
-    "btc_usd": 45807.68
+    "gold_usd": 3696.560059,
+    "btc_usd": 45226.19
   },
   "history": {
     "title": "1903: Wright Kardeşler ilk motorlu uçuşu yaptı",
