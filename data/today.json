@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:38:22.234831+00:00",
+  "generated_at": "2026-12-18T14:36:56.164844+00:00",
   "date": {
     "day": 18,
     "month": 12,
@@ -16,8 +16,8 @@
     "yatsi": "18:09"
   },
   "weather": {
-    "temp_f": 30,
-    "temp_c": -1,
+    "temp_f": 39,
+    "temp_c": 4,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,50 +25,50 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 46,
+        "temp_f": 47,
         "temp_c": 8
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 39,
+        "temp_f": 40,
         "temp_c": 4
       },
       {
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 50,
-        "temp_c": 10
+        "temp_f": 49,
+        "temp_c": 9
       },
       {
         "day_tr": "Pzt",
         "condition": "cloud",
         "condition_code": 3,
+        "temp_f": 53,
+        "temp_c": 12
+      },
+      {
+        "day_tr": "Sal",
+        "condition": "cloud_sun",
+        "condition_code": 2,
         "temp_f": 55,
         "temp_c": 13
       },
       {
-        "day_tr": "Sal",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 54,
-        "temp_c": 12
-      },
-      {
         "day_tr": "Çar",
         "condition": "drizzle",
-        "condition_code": 53,
-        "temp_f": 59,
-        "temp_c": 15
+        "condition_code": 55,
+        "temp_f": 60,
+        "temp_c": 16
       }
     ]
   },
   "finance": {
     "usd_try": 51.307,
-    "gold_usd": 3670.370117,
-    "btc_usd": 44803.05
+    "gold_usd": 3636.780029,
+    "btc_usd": 44324.61
   },
   "history": {
     "title": "1865: ABD'de köleliği kaldıran 13. Ek Madde onaylandı",
