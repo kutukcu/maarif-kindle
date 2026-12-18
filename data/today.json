@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:26:23.196985+00:00",
+  "generated_at": "2026-12-18T23:17:02.002936+00:00",
   "date": {
     "day": 18,
     "month": 12,
@@ -16,10 +16,10 @@
     "yatsi": "18:09"
   },
   "weather": {
-    "temp_f": 48,
-    "temp_c": 9,
-    "condition": "cloud",
-    "condition_code": 3,
+    "temp_f": 39,
+    "temp_c": 4,
+    "condition": "sun",
+    "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
@@ -66,9 +66,9 @@
     ]
   },
   "finance": {
-    "usd_try": 51.307,
-    "gold_usd": 3650.330078,
-    "btc_usd": 45716.44
+    "usd_try": 51.417,
+    "gold_usd": 3657.75,
+    "btc_usd": 45643.39
   },
   "history": {
     "title": "1865: ABD'de köleliği kaldıran 13. Ek Madde onaylandı",
