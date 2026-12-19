@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:18:26.186447+00:00",
+  "generated_at": "2026-12-19T19:28:36.012188+00:00",
   "date": {
     "day": 19,
     "month": 12,
@@ -16,17 +16,17 @@
     "yatsi": "18:10"
   },
   "weather": {
-    "temp_f": 39,
+    "temp_f": 40,
     "temp_c": 4,
-    "condition": "cloud",
-    "condition_code": 3,
+    "condition": "cloud_sun",
+    "condition_code": 2,
     "forecast": [
       {
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 42,
-        "temp_c": 6
+        "temp_f": 41,
+        "temp_c": 5
       },
       {
         "day_tr": "Yarın",
@@ -39,15 +39,15 @@
         "day_tr": "Pzt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 50,
-        "temp_c": 10
+        "temp_f": 49,
+        "temp_c": 9
       },
       {
         "day_tr": "Sal",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 54,
-        "temp_c": 12
+        "temp_f": 52,
+        "temp_c": 11
       },
       {
         "day_tr": "Çar",
@@ -59,16 +59,16 @@
       {
         "day_tr": "Per",
         "condition": "rain",
-        "condition_code": 81,
-        "temp_f": 63,
-        "temp_c": 17
+        "condition_code": 80,
+        "temp_f": 61,
+        "temp_c": 16
       }
     ]
   },
   "finance": {
     "usd_try": 51.417,
     "gold_usd": 3657.75,
-    "btc_usd": 47248.68
+    "btc_usd": 46986.75
   },
   "history": {
     "title": "1998: ABD Meclisi Clinton'ın azlini oyladı",
