@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:17:02.002936+00:00",
+  "generated_at": "2026-12-19T03:31:55.654807+00:00",
   "date": {
     "day": 18,
     "month": 12,
@@ -16,10 +16,10 @@
     "yatsi": "18:09"
   },
   "weather": {
-    "temp_f": 39,
-    "temp_c": 4,
-    "condition": "sun",
-    "condition_code": 0,
+    "temp_f": 38,
+    "temp_c": 3,
+    "condition": "cloud",
+    "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
@@ -32,34 +32,34 @@
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 40,
-        "temp_c": 4
+        "temp_f": 41,
+        "temp_c": 5
       },
       {
         "day_tr": "Paz",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
-        "temp_c": 8
+        "temp_f": 49,
+        "temp_c": 9
       },
       {
         "day_tr": "Pzt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 52,
+        "temp_f": 51,
         "temp_c": 11
       },
       {
         "day_tr": "Sal",
-        "condition": "sun",
-        "condition_code": 0,
-        "temp_f": 52,
+        "condition": "cloud_sun",
+        "condition_code": 2,
+        "temp_f": 51,
         "temp_c": 11
       },
       {
         "day_tr": "Çar",
-        "condition": "drizzle",
-        "condition_code": 55,
+        "condition": "rain",
+        "condition_code": 81,
         "temp_f": 60,
         "temp_c": 16
       }
@@ -68,7 +68,7 @@
   "finance": {
     "usd_try": 51.417,
     "gold_usd": 3657.75,
-    "btc_usd": 45643.39
+    "btc_usd": 46872.56
   },
   "history": {
     "title": "1865: ABD'de köleliği kaldıran 13. Ek Madde onaylandı",
