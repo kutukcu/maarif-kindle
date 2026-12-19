@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-19T03:31:55.654807+00:00",
+  "generated_at": "2026-12-19T09:48:32.274013+00:00",
   "date": {
-    "day": 18,
+    "day": 19,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "CUMA",
-    "iso": "2026-12-18"
+    "weekday_tr": "CUMARTESİ",
+    "iso": "2026-12-19"
   },
   "prayer_times": {
-    "imsak": "05:53",
+    "imsak": "05:54",
     "gunes": "07:23",
-    "ogle": "12:06",
+    "ogle": "12:07",
     "ikindi": "14:32",
-    "aksam": "16:49",
-    "yatsi": "18:09"
+    "aksam": "16:50",
+    "yatsi": "18:10"
   },
   "weather": {
-    "temp_f": 38,
-    "temp_c": 3,
+    "temp_f": 32,
+    "temp_c": 0,
     "condition": "cloud",
     "condition_code": 3,
     "forecast": [
@@ -25,58 +25,58 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 49,
-        "temp_c": 9
+        "temp_f": 42,
+        "temp_c": 6
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 41,
-        "temp_c": 5
-      },
-      {
-        "day_tr": "Paz",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 49,
-        "temp_c": 9
+        "temp_f": 50,
+        "temp_c": 10
       },
       {
         "day_tr": "Pzt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 51,
+        "temp_f": 52,
         "temp_c": 11
       },
       {
         "day_tr": "Sal",
-        "condition": "cloud_sun",
-        "condition_code": 2,
-        "temp_f": 51,
-        "temp_c": 11
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 53,
+        "temp_c": 12
       },
       {
         "day_tr": "Çar",
-        "condition": "rain",
-        "condition_code": 81,
+        "condition": "drizzle",
+        "condition_code": 51,
         "temp_f": 60,
         "temp_c": 16
+      },
+      {
+        "day_tr": "Per",
+        "condition": "rain",
+        "condition_code": 80,
+        "temp_f": 65,
+        "temp_c": 18
       }
     ]
   },
   "finance": {
     "usd_try": 51.417,
     "gold_usd": 3657.75,
-    "btc_usd": 46872.56
+    "btc_usd": 46959.91
   },
   "history": {
-    "title": "1865: ABD'de köleliği kaldıran 13. Ek Madde onaylandı",
+    "title": "1998: ABD Meclisi Clinton'ın azlini oyladı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Küçük avantajların peşinden koşarken büyük başarılardan olabilirsiniz.",
-    "author": "Konfüçyüs"
+    "text": "Dost kara günde belli olur.",
+    "author": "Atasözü"
   }
 }
