@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:12:45.490271+00:00",
+  "generated_at": "2026-12-20T22:03:29.566079+00:00",
   "date": {
     "day": 20,
     "month": 12,
@@ -16,8 +16,8 @@
     "yatsi": "18:10"
   },
   "weather": {
-    "temp_f": 47,
-    "temp_c": 8,
+    "temp_f": 42,
+    "temp_c": 6,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,15 +25,15 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 48,
+        "temp_f": 49,
         "temp_c": 9
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 53,
-        "temp_c": 12
+        "temp_f": 52,
+        "temp_c": 11
       },
       {
         "day_tr": "Sal",
@@ -68,7 +68,7 @@
   "finance": {
     "usd_try": 51.417,
     "gold_usd": 3657.75,
-    "btc_usd": 46743.9
+    "btc_usd": 46401.4
   },
   "history": {
     "title": "1803: ABD, Louisiana bölgesini Fransa'dan resmen devraldı",
