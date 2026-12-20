@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-20T01:37:52.006264+00:00",
+  "generated_at": "2026-12-20T07:29:18.331952+00:00",
   "date": {
-    "day": 19,
+    "day": 20,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "CUMARTESİ",
-    "iso": "2026-12-19"
+    "weekday_tr": "PAZAR",
+    "iso": "2026-12-20"
   },
   "prayer_times": {
     "imsak": "05:54",
-    "gunes": "07:23",
+    "gunes": "07:24",
     "ogle": "12:07",
     "ikindi": "14:32",
     "aksam": "16:50",
     "yatsi": "18:10"
   },
   "weather": {
-    "temp_f": 31,
-    "temp_c": -1,
+    "temp_f": 26,
+    "temp_c": -3,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,58 +25,58 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 41,
-        "temp_c": 5
+        "temp_f": 47,
+        "temp_c": 8
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 48,
-        "temp_c": 9
-      },
-      {
-        "day_tr": "Pzt",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 49,
-        "temp_c": 9
+        "temp_f": 52,
+        "temp_c": 11
       },
       {
         "day_tr": "Sal",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 53,
-        "temp_c": 12
+        "temp_f": 50,
+        "temp_c": 10
       },
       {
         "day_tr": "Çar",
-        "condition": "rain",
-        "condition_code": 61,
+        "condition": "drizzle",
+        "condition_code": 53,
         "temp_f": 60,
         "temp_c": 16
       },
       {
         "day_tr": "Per",
         "condition": "rain",
-        "condition_code": 81,
+        "condition_code": 80,
         "temp_f": 67,
         "temp_c": 19
+      },
+      {
+        "day_tr": "Cum",
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 45,
+        "temp_c": 7
       }
     ]
   },
   "finance": {
     "usd_try": 51.417,
     "gold_usd": 3657.75,
-    "btc_usd": 47000.02
+    "btc_usd": 46428.28
   },
   "history": {
-    "title": "1998: ABD Meclisi Clinton'ın azlini oyladı",
+    "title": "1803: ABD, Louisiana bölgesini Fransa'dan resmen devraldı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Dost kara günde belli olur.",
-    "author": "Atasözü"
+    "text": "Kimse, korktuğu adamı sevmez.",
+    "author": "Aristoteles"
   }
 }
