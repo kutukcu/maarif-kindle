@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:59:39.723064+00:00",
+  "generated_at": "2026-12-20T18:12:45.490271+00:00",
   "date": {
     "day": 20,
     "month": 12,
@@ -16,8 +16,8 @@
     "yatsi": "18:10"
   },
   "weather": {
-    "temp_f": 29,
-    "temp_c": -2,
+    "temp_f": 47,
+    "temp_c": 8,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,8 +25,8 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 46,
-        "temp_c": 8
+        "temp_f": 48,
+        "temp_c": 9
       },
       {
         "day_tr": "Yarın",
@@ -44,31 +44,31 @@
       },
       {
         "day_tr": "Çar",
-        "condition": "rain",
-        "condition_code": 61,
+        "condition": "drizzle",
+        "condition_code": 55,
         "temp_f": 60,
         "temp_c": 16
       },
       {
         "day_tr": "Per",
-        "condition": "heavy_rain",
-        "condition_code": 82,
+        "condition": "rain",
+        "condition_code": 81,
         "temp_f": 66,
         "temp_c": 19
       },
       {
         "day_tr": "Cum",
-        "condition": "snow",
-        "condition_code": 71,
-        "temp_f": 43,
-        "temp_c": 6
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 44,
+        "temp_c": 7
       }
     ]
   },
   "finance": {
     "usd_try": 51.417,
     "gold_usd": 3657.75,
-    "btc_usd": 47084.28
+    "btc_usd": 46743.9
   },
   "history": {
     "title": "1803: ABD, Louisiana bölgesini Fransa'dan resmen devraldı",
