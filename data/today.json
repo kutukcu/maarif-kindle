@@ -1,46 +1,39 @@
 {
-  "generated_at": "2026-12-21T01:46:11.143451+00:00",
+  "generated_at": "2026-12-21T08:17:53.733500+00:00",
   "date": {
-    "day": 20,
+    "day": 21,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "PAZAR",
-    "iso": "2026-12-20"
+    "weekday_tr": "PAZARTESİ",
+    "iso": "2026-12-21"
   },
   "prayer_times": {
-    "imsak": "05:54",
-    "gunes": "07:24",
-    "ogle": "12:07",
-    "ikindi": "14:32",
-    "aksam": "16:50",
-    "yatsi": "18:10"
+    "imsak": "05:55",
+    "gunes": "07:25",
+    "ogle": "12:08",
+    "ikindi": "14:33",
+    "aksam": "16:51",
+    "yatsi": "18:11"
   },
   "weather": {
-    "temp_f": 38,
-    "temp_c": 3,
-    "condition": "cloud_sun",
-    "condition_code": 2,
+    "temp_f": 40,
+    "temp_c": 4,
+    "condition": "cloud",
+    "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 49,
-        "temp_c": 9
+        "temp_f": 54,
+        "temp_c": 12
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 53,
-        "temp_c": 12
-      },
-      {
-        "day_tr": "Sal",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 50,
-        "temp_c": 10
+        "temp_f": 49,
+        "temp_c": 9
       },
       {
         "day_tr": "Çar",
@@ -59,24 +52,31 @@
       {
         "day_tr": "Cum",
         "condition": "snow",
-        "condition_code": 73,
-        "temp_f": 43,
-        "temp_c": 6
+        "condition_code": 85,
+        "temp_f": 41,
+        "temp_c": 5
+      },
+      {
+        "day_tr": "Cmt",
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 48,
+        "temp_c": 9
       }
     ]
   },
   "finance": {
     "usd_try": 51.417,
-    "gold_usd": 3670.219971,
-    "btc_usd": 45972.48
+    "gold_usd": 3648.0,
+    "btc_usd": 45606.72
   },
   "history": {
-    "title": "1803: ABD, Louisiana bölgesini Fransa'dan resmen devraldı",
+    "title": "1913: İlk çapraz bulmaca yayımlandı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Kimse, korktuğu adamı sevmez.",
-    "author": "Aristoteles"
+    "text": "Mümin kardeşine tebessüm etmen sadakadır.",
+    "author": "Hz. Muhammed (s.a.v.)"
   }
 }
