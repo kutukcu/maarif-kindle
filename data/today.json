@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:03:29.566079+00:00",
+  "generated_at": "2026-12-21T01:46:11.143451+00:00",
   "date": {
     "day": 20,
     "month": 12,
@@ -16,10 +16,10 @@
     "yatsi": "18:10"
   },
   "weather": {
-    "temp_f": 42,
-    "temp_c": 6,
-    "condition": "sun",
-    "condition_code": 0,
+    "temp_f": 38,
+    "temp_c": 3,
+    "condition": "cloud_sun",
+    "condition_code": 2,
     "forecast": [
       {
         "day_tr": "Bugün",
@@ -32,15 +32,15 @@
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 52,
-        "temp_c": 11
+        "temp_f": 53,
+        "temp_c": 12
       },
       {
         "day_tr": "Sal",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 51,
-        "temp_c": 11
+        "temp_f": 50,
+        "temp_c": 10
       },
       {
         "day_tr": "Çar",
@@ -51,24 +51,24 @@
       },
       {
         "day_tr": "Per",
-        "condition": "rain",
-        "condition_code": 81,
-        "temp_f": 66,
-        "temp_c": 19
+        "condition": "heavy_rain",
+        "condition_code": 82,
+        "temp_f": 65,
+        "temp_c": 18
       },
       {
         "day_tr": "Cum",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 44,
-        "temp_c": 7
+        "condition": "snow",
+        "condition_code": 73,
+        "temp_f": 43,
+        "temp_c": 6
       }
     ]
   },
   "finance": {
     "usd_try": 51.417,
-    "gold_usd": 3657.75,
-    "btc_usd": 46401.4
+    "gold_usd": 3670.219971,
+    "btc_usd": 45972.48
   },
   "history": {
     "title": "1803: ABD, Louisiana bölgesini Fransa'dan resmen devraldı",
