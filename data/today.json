@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:26:01.189579+00:00",
+  "generated_at": "2026-12-22T21:47:17.648968+00:00",
   "date": {
     "day": 22,
     "month": 12,
@@ -19,35 +19,35 @@
     "temp_f": 48,
     "temp_c": 9,
     "condition": "sun",
-    "condition_code": 1,
+    "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 52,
-        "temp_c": 11
+        "temp_f": 54,
+        "temp_c": 12
       },
       {
         "day_tr": "Yarın",
-        "condition": "drizzle",
-        "condition_code": 55,
-        "temp_f": 64,
-        "temp_c": 18
+        "condition": "rain",
+        "condition_code": 63,
+        "temp_f": 66,
+        "temp_c": 19
       },
       {
         "day_tr": "Per",
         "condition": "rain",
         "condition_code": 81,
-        "temp_f": 67,
+        "temp_f": 66,
         "temp_c": 19
       },
       {
         "day_tr": "Cum",
         "condition": "heavy_snow",
-        "condition_code": 86,
-        "temp_f": 39,
-        "temp_c": 4
+        "condition_code": 75,
+        "temp_f": 38,
+        "temp_c": 3
       },
       {
         "day_tr": "Cmt",
@@ -58,17 +58,17 @@
       },
       {
         "day_tr": "Paz",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 51,
-        "temp_c": 11
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 50,
+        "temp_c": 10
       }
     ]
   },
   "finance": {
     "usd_try": 51.462,
-    "gold_usd": 3595.659912,
-    "btc_usd": 45275.69
+    "gold_usd": 3597.409912,
+    "btc_usd": 47750.0
   },
   "history": {
     "title": "1944: McAuliffe, Bastogne'de 'Nuts!' dedi",
