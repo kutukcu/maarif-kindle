@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:31:39.318614+00:00",
+  "generated_at": "2026-12-22T01:09:39.839783+00:00",
   "date": {
     "day": 21,
     "month": 12,
@@ -16,8 +16,8 @@
     "yatsi": "18:11"
   },
   "weather": {
-    "temp_f": 54,
-    "temp_c": 12,
+    "temp_f": 45,
+    "temp_c": 7,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,50 +25,50 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 56,
-        "temp_c": 13
+        "temp_f": 57,
+        "temp_c": 14
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 50,
-        "temp_c": 10
+        "temp_f": 52,
+        "temp_c": 11
       },
       {
         "day_tr": "Çar",
         "condition": "rain",
         "condition_code": 63,
-        "temp_f": 61,
-        "temp_c": 16
+        "temp_f": 62,
+        "temp_c": 17
       },
       {
         "day_tr": "Per",
         "condition": "heavy_rain",
         "condition_code": 82,
-        "temp_f": 67,
+        "temp_f": 66,
         "temp_c": 19
       },
       {
         "day_tr": "Cum",
-        "condition": "snow",
-        "condition_code": 73,
-        "temp_f": 42,
-        "temp_c": 6
+        "condition": "heavy_snow",
+        "condition_code": 75,
+        "temp_f": 40,
+        "temp_c": 4
       },
       {
         "day_tr": "Cmt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 50,
-        "temp_c": 10
+        "temp_f": 51,
+        "temp_c": 11
       }
     ]
   },
   "finance": {
     "usd_try": 51.438,
-    "gold_usd": 3617.26001,
-    "btc_usd": 44716.91
+    "gold_usd": 3604.429932,
+    "btc_usd": 44799.99
   },
   "history": {
     "title": "1913: İlk çapraz bulmaca yayımlandı",
