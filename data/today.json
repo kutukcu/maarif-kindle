@@ -1,82 +1,82 @@
 {
-  "generated_at": "2026-12-23T01:55:21.098011+00:00",
+  "generated_at": "2026-12-23T08:12:14.274566+00:00",
   "date": {
-    "day": 22,
+    "day": 23,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "SALI",
-    "iso": "2026-12-22"
+    "weekday_tr": "ÇARŞAMBA",
+    "iso": "2026-12-23"
   },
   "prayer_times": {
-    "imsak": "05:55",
-    "gunes": "07:25",
-    "ogle": "12:08",
-    "ikindi": "14:33",
-    "aksam": "16:51",
-    "yatsi": "18:11"
+    "imsak": "05:56",
+    "gunes": "07:26",
+    "ogle": "12:09",
+    "ikindi": "14:34",
+    "aksam": "16:52",
+    "yatsi": "18:12"
   },
   "weather": {
-    "temp_f": 40,
-    "temp_c": 4,
+    "temp_f": 37,
+    "temp_c": 3,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 54,
-        "temp_c": 12
-      },
-      {
-        "day_tr": "Yarın",
         "condition": "rain",
         "condition_code": 63,
         "temp_f": 65,
         "temp_c": 18
       },
       {
-        "day_tr": "Per",
-        "condition": "heavy_snow",
-        "condition_code": 75,
-        "temp_f": 67,
-        "temp_c": 19
+        "day_tr": "Yarın",
+        "condition": "snow",
+        "condition_code": 71,
+        "temp_f": 68,
+        "temp_c": 20
       },
       {
         "day_tr": "Cum",
         "condition": "heavy_snow",
         "condition_code": 75,
-        "temp_f": 37,
+        "temp_f": 38,
         "temp_c": 3
       },
       {
         "day_tr": "Cmt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
+        "temp_f": 46,
         "temp_c": 8
       },
       {
         "day_tr": "Paz",
-        "condition": "rain",
-        "condition_code": 61,
-        "temp_f": 48,
-        "temp_c": 9
+        "condition": "snow",
+        "condition_code": 71,
+        "temp_f": 46,
+        "temp_c": 8
+      },
+      {
+        "day_tr": "Pzt",
+        "condition": "snow",
+        "condition_code": 71,
+        "temp_f": 44,
+        "temp_c": 7
       }
     ]
   },
   "finance": {
     "usd_try": 51.462,
-    "gold_usd": 3599.25,
-    "btc_usd": 47063.74
+    "gold_usd": 3605.0,
+    "btc_usd": 47292.29
   },
   "history": {
-    "title": "1944: McAuliffe, Bastogne'de 'Nuts!' dedi",
+    "title": "1888: Ressam Vincent van Gogh, kendi kulağını kesti",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Yalancının mumu yatsıya kadar yanar.",
-    "author": "Atasözü"
+    "text": "Birisinin hatasına öfkelendiğinde derhal kendine bak ve kendinin de nasıl hata yaptığını düşün.",
+    "author": "Marcus Aurelius"
   }
 }
