@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:12:14.274566+00:00",
+  "generated_at": "2026-12-23T16:13:09.139971+00:00",
   "date": {
     "day": 23,
     "month": 12,
@@ -16,10 +16,10 @@
     "yatsi": "18:12"
   },
   "weather": {
-    "temp_f": 37,
-    "temp_c": 3,
-    "condition": "sun",
-    "condition_code": 0,
+    "temp_f": 57,
+    "temp_c": 14,
+    "condition": "cloud",
+    "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
@@ -31,30 +31,30 @@
       {
         "day_tr": "Yarın",
         "condition": "snow",
-        "condition_code": 71,
-        "temp_f": 68,
-        "temp_c": 20
+        "condition_code": 73,
+        "temp_f": 66,
+        "temp_c": 19
       },
       {
         "day_tr": "Cum",
         "condition": "heavy_snow",
         "condition_code": 75,
-        "temp_f": 38,
+        "temp_f": 37,
         "temp_c": 3
       },
       {
         "day_tr": "Cmt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 46,
+        "temp_f": 47,
         "temp_c": 8
       },
       {
         "day_tr": "Paz",
         "condition": "snow",
-        "condition_code": 71,
-        "temp_f": 46,
-        "temp_c": 8
+        "condition_code": 73,
+        "temp_f": 43,
+        "temp_c": 6
       },
       {
         "day_tr": "Pzt",
@@ -66,9 +66,9 @@
     ]
   },
   "finance": {
-    "usd_try": 51.462,
-    "gold_usd": 3605.0,
-    "btc_usd": 47292.29
+    "usd_try": 51.463,
+    "gold_usd": 3576.959961,
+    "btc_usd": 46660.9
   },
   "history": {
     "title": "1888: Ressam Vincent van Gogh, kendi kulağını kesti",
