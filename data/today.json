@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T02:09:30.008137+00:00",
+  "generated_at": "2026-12-24T09:44:38.636655+00:00",
   "date": {
-    "day": 23,
+    "day": 24,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "ÇARŞAMBA",
-    "iso": "2026-12-23"
+    "weekday_tr": "PERŞEMBE",
+    "iso": "2026-12-24"
   },
   "prayer_times": {
     "imsak": "05:56",
@@ -16,27 +16,20 @@
     "yatsi": "18:12"
   },
   "weather": {
-    "temp_f": 60,
-    "temp_c": 16,
-    "condition": "drizzle",
-    "condition_code": 51,
+    "temp_f": 64,
+    "temp_c": 18,
+    "condition": "cloud",
+    "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
         "condition": "rain",
         "condition_code": 63,
-        "temp_f": 64,
-        "temp_c": 18
-      },
-      {
-        "day_tr": "Yarın",
-        "condition": "snow",
-        "condition_code": 73,
         "temp_f": 68,
         "temp_c": 20
       },
       {
-        "day_tr": "Cum",
+        "day_tr": "Yarın",
         "condition": "heavy_snow",
         "condition_code": 75,
         "temp_f": 37,
@@ -46,37 +39,44 @@
         "day_tr": "Cmt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 45,
-        "temp_c": 7
+        "temp_f": 46,
+        "temp_c": 8
       },
       {
         "day_tr": "Paz",
-        "condition": "snow",
-        "condition_code": 73,
+        "condition": "drizzle",
+        "condition_code": 51,
         "temp_f": 45,
         "temp_c": 7
       },
       {
         "day_tr": "Pzt",
-        "condition": "drizzle",
-        "condition_code": 55,
-        "temp_f": 42,
-        "temp_c": 6
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 46,
+        "temp_c": 8
+      },
+      {
+        "day_tr": "Sal",
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 41,
+        "temp_c": 5
       }
     ]
   },
   "finance": {
     "usd_try": 51.463,
-    "gold_usd": 3622.879883,
-    "btc_usd": 47178.69
+    "gold_usd": 3652.409912,
+    "btc_usd": 48142.41
   },
   "history": {
-    "title": "1888: Ressam Vincent van Gogh, kendi kulağını kesti",
+    "title": "1914: Siperlerde kendiliğinden Noel Ateşkesi oldu",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Birisinin hatasına öfkelendiğinde derhal kendine bak ve kendinin de nasıl hata yaptığını düşün.",
-    "author": "Marcus Aurelius"
+    "text": "Daha mutlu birini rahatsız eden kimse asla mutlu olmayacaktır.",
+    "author": "Seneca"
   }
 }
