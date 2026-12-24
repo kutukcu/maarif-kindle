@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:58:18.246403+00:00",
+  "generated_at": "2026-12-24T21:51:49.827416+00:00",
   "date": {
     "day": 24,
     "month": 12,
@@ -16,59 +16,59 @@
     "yatsi": "18:12"
   },
   "weather": {
-    "temp_f": 68,
-    "temp_c": 20,
-    "condition": "cloud",
-    "condition_code": 3,
+    "temp_f": 57,
+    "temp_c": 14,
+    "condition": "drizzle",
+    "condition_code": 51,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "heavy_rain",
-        "condition_code": 65,
-        "temp_f": 68,
-        "temp_c": 20
+        "condition": "rain",
+        "condition_code": 63,
+        "temp_f": 66,
+        "temp_c": 19
       },
       {
         "day_tr": "Yarın",
         "condition": "heavy_snow",
         "condition_code": 75,
-        "temp_f": 37,
-        "temp_c": 3
+        "temp_f": 40,
+        "temp_c": 4
       },
       {
         "day_tr": "Cmt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 44,
-        "temp_c": 7
+        "temp_f": 46,
+        "temp_c": 8
       },
       {
         "day_tr": "Paz",
         "condition": "drizzle",
         "condition_code": 51,
-        "temp_f": 43,
-        "temp_c": 6
+        "temp_f": 40,
+        "temp_c": 4
       },
       {
         "day_tr": "Pzt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 44,
+        "temp_f": 45,
         "temp_c": 7
       },
       {
         "day_tr": "Sal",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 40,
-        "temp_c": 4
+        "temp_f": 42,
+        "temp_c": 6
       }
     ]
   },
   "finance": {
     "usd_try": 51.604,
-    "gold_usd": 3630.030029,
-    "btc_usd": 49777.3
+    "gold_usd": 3636.98999,
+    "btc_usd": 48509.09
   },
   "history": {
     "title": "1914: Siperlerde kendiliğinden Noel Ateşkesi oldu",
