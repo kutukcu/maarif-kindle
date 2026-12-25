@@ -1,42 +1,35 @@
 {
-  "generated_at": "2026-12-25T02:03:23.725927+00:00",
+  "generated_at": "2026-12-25T09:46:31.161799+00:00",
   "date": {
-    "day": 24,
+    "day": 25,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "PERŞEMBE",
-    "iso": "2026-12-24"
+    "weekday_tr": "CUMA",
+    "iso": "2026-12-25"
   },
   "prayer_times": {
     "imsak": "05:56",
     "gunes": "07:26",
-    "ogle": "12:09",
-    "ikindi": "14:34",
-    "aksam": "16:52",
-    "yatsi": "18:12"
+    "ogle": "12:10",
+    "ikindi": "14:35",
+    "aksam": "16:53",
+    "yatsi": "18:13"
   },
   "weather": {
-    "temp_f": 44,
-    "temp_c": 7,
-    "condition": "rain",
-    "condition_code": 61,
+    "temp_f": 35,
+    "temp_c": 2,
+    "condition": "cloud",
+    "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "rain",
-        "condition_code": 63,
-        "temp_f": 66,
-        "temp_c": 19
-      },
-      {
-        "day_tr": "Yarın",
-        "condition": "heavy_snow",
-        "condition_code": 75,
-        "temp_f": 40,
+        "condition": "snow",
+        "condition_code": 73,
+        "temp_f": 39,
         "temp_c": 4
       },
       {
-        "day_tr": "Cmt",
+        "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
         "temp_f": 48,
@@ -45,7 +38,7 @@
       {
         "day_tr": "Paz",
         "condition": "drizzle",
-        "condition_code": 53,
+        "condition_code": 51,
         "temp_f": 44,
         "temp_c": 7
       },
@@ -60,6 +53,13 @@
         "day_tr": "Sal",
         "condition": "cloud",
         "condition_code": 3,
+        "temp_f": 45,
+        "temp_c": 7
+      },
+      {
+        "day_tr": "Çar",
+        "condition": "cloud",
+        "condition_code": 3,
         "temp_f": 43,
         "temp_c": 6
       }
@@ -68,15 +68,15 @@
   "finance": {
     "usd_try": 51.604,
     "gold_usd": 3636.98999,
-    "btc_usd": 49449.4
+    "btc_usd": 50297.83
   },
   "history": {
-    "title": "1914: Siperlerde kendiliğinden Noel Ateşkesi oldu",
+    "title": "Amerika'da Noel (Resmi Tatil)",
     "turkish": null,
-    "us": null
+    "us": "Amerika'da Noel (Resmi Tatil)"
   },
   "quote": {
-    "text": "Daha mutlu birini rahatsız eden kimse asla mutlu olmayacaktır.",
-    "author": "Seneca"
+    "text": "İşler, iş olarak şerefli veya şerefsiz diye ayrılmaz; yapılış maksadına göre şerefli olur.",
+    "author": "Aristoteles"
   }
 }
