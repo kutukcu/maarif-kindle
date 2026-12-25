@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:58:46.869407+00:00",
+  "generated_at": "2026-12-25T21:51:51.333044+00:00",
   "date": {
     "day": 25,
     "month": 12,
@@ -16,16 +16,16 @@
     "yatsi": "18:13"
   },
   "weather": {
-    "temp_f": 37,
-    "temp_c": 3,
+    "temp_f": 36,
+    "temp_c": 2,
     "condition": "sun",
-    "condition_code": 1,
+    "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
         "condition": "snow",
         "condition_code": 73,
-        "temp_f": 39,
+        "temp_f": 40,
         "temp_c": 4
       },
       {
@@ -38,23 +38,23 @@
       {
         "day_tr": "Paz",
         "condition": "rain",
-        "condition_code": 61,
-        "temp_f": 44,
+        "condition_code": 63,
+        "temp_f": 45,
         "temp_c": 7
       },
       {
         "day_tr": "Pzt",
         "condition": "snow",
-        "condition_code": 71,
-        "temp_f": 44,
-        "temp_c": 7
+        "condition_code": 73,
+        "temp_f": 41,
+        "temp_c": 5
       },
       {
         "day_tr": "Sal",
-        "condition": "snow",
-        "condition_code": 85,
-        "temp_f": 43,
-        "temp_c": 6
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 46,
+        "temp_c": 8
       },
       {
         "day_tr": "Çar",
@@ -68,7 +68,7 @@
   "finance": {
     "usd_try": 51.604,
     "gold_usd": 3636.98999,
-    "btc_usd": 49531.12
+    "btc_usd": 49743.06
   },
   "history": {
     "title": "Amerika'da Noel (Resmi Tatil)",
