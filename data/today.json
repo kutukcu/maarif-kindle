@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:52:13.664334+00:00",
+  "generated_at": "2026-12-26T23:18:21.806145+00:00",
   "date": {
     "day": 26,
     "month": 12,
@@ -16,24 +16,24 @@
     "yatsi": "18:13"
   },
   "weather": {
-    "temp_f": 48,
-    "temp_c": 9,
-    "condition": "cloud",
-    "condition_code": 3,
+    "temp_f": 40,
+    "temp_c": 4,
+    "condition": "sun",
+    "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 49,
-        "temp_c": 9
+        "temp_f": 50,
+        "temp_c": 10
       },
       {
         "day_tr": "Yarın",
-        "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 44,
-        "temp_c": 7
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 46,
+        "temp_c": 8
       },
       {
         "day_tr": "Pzt",
@@ -68,7 +68,7 @@
   "finance": {
     "usd_try": 51.604,
     "gold_usd": 3636.98999,
-    "btc_usd": 49457.6
+    "btc_usd": 49272.07
   },
   "history": {
     "title": "2004: Hint Okyanusu'nda büyük deprem ve tsunami yaşandı",
