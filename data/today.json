@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-26T01:58:51.547442+00:00",
+  "generated_at": "2026-12-26T08:20:32.424038+00:00",
   "date": {
-    "day": 25,
+    "day": 26,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "CUMA",
-    "iso": "2026-12-25"
+    "weekday_tr": "CUMARTESİ",
+    "iso": "2026-12-26"
   },
   "prayer_times": {
-    "imsak": "05:56",
-    "gunes": "07:26",
+    "imsak": "05:57",
+    "gunes": "07:27",
     "ogle": "12:10",
     "ikindi": "14:35",
     "aksam": "16:53",
     "yatsi": "18:13"
   },
   "weather": {
-    "temp_f": 32,
-    "temp_c": 0,
+    "temp_f": 31,
+    "temp_c": -1,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "snow",
-        "condition_code": 73,
-        "temp_f": 40,
-        "temp_c": 4
-      },
-      {
-        "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
         "temp_f": 48,
         "temp_c": 9
       },
       {
-        "day_tr": "Paz",
-        "condition": "rain",
-        "condition_code": 63,
-        "temp_f": 45,
-        "temp_c": 7
+        "day_tr": "Yarın",
+        "condition": "drizzle",
+        "condition_code": 55,
+        "temp_f": 46,
+        "temp_c": 8
       },
       {
         "day_tr": "Pzt",
-        "condition": "snow",
-        "condition_code": 73,
-        "temp_f": 40,
-        "temp_c": 4
+        "condition": "rain",
+        "condition_code": 63,
+        "temp_f": 42,
+        "temp_c": 6
       },
       {
         "day_tr": "Sal",
         "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 44,
-        "temp_c": 7
+        "condition_code": 53,
+        "temp_f": 41,
+        "temp_c": 5
       },
       {
         "day_tr": "Çar",
-        "condition": "fog",
-        "condition_code": 45,
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 47,
+        "temp_c": 8
+      },
+      {
+        "day_tr": "Per",
+        "condition": "cloud",
+        "condition_code": 3,
         "temp_f": 44,
         "temp_c": 7
       }
@@ -68,15 +68,15 @@
   "finance": {
     "usd_try": 51.604,
     "gold_usd": 3636.98999,
-    "btc_usd": 49977.13
+    "btc_usd": 49158.84
   },
   "history": {
-    "title": "Amerika'da Noel (Resmi Tatil)",
+    "title": "2004: Hint Okyanusu'nda büyük deprem ve tsunami yaşandı",
     "turkish": null,
-    "us": "Amerika'da Noel (Resmi Tatil)"
+    "us": null
   },
   "quote": {
-    "text": "İşler, iş olarak şerefli veya şerefsiz diye ayrılmaz; yapılış maksadına göre şerefli olur.",
-    "author": "Aristoteles"
+    "text": "Her şey, biz ona nasıl bakarsak bize öyle görünür.",
+    "author": "Seneca"
   }
 }
