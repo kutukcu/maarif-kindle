@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:20:32.424038+00:00",
+  "generated_at": "2026-12-26T15:28:02.175453+00:00",
   "date": {
     "day": 26,
     "month": 12,
@@ -11,13 +11,13 @@
     "imsak": "05:57",
     "gunes": "07:27",
     "ogle": "12:10",
-    "ikindi": "14:35",
+    "ikindi": "14:36",
     "aksam": "16:53",
     "yatsi": "18:13"
   },
   "weather": {
-    "temp_f": 31,
-    "temp_c": -1,
+    "temp_f": 36,
+    "temp_c": 2,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,15 +25,15 @@
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 48,
-        "temp_c": 9
+        "temp_f": 46,
+        "temp_c": 8
       },
       {
         "day_tr": "Yarın",
         "condition": "drizzle",
-        "condition_code": 55,
-        "temp_f": 46,
-        "temp_c": 8
+        "condition_code": 51,
+        "temp_f": 44,
+        "temp_c": 7
       },
       {
         "day_tr": "Pzt",
@@ -45,30 +45,30 @@
       {
         "day_tr": "Sal",
         "condition": "drizzle",
-        "condition_code": 53,
-        "temp_f": 41,
-        "temp_c": 5
+        "condition_code": 51,
+        "temp_f": 43,
+        "temp_c": 6
       },
       {
         "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
-        "temp_c": 8
+        "temp_f": 44,
+        "temp_c": 7
       },
       {
         "day_tr": "Per",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 44,
-        "temp_c": 7
+        "temp_f": 42,
+        "temp_c": 6
       }
     ]
   },
   "finance": {
     "usd_try": 51.604,
     "gold_usd": 3636.98999,
-    "btc_usd": 49158.84
+    "btc_usd": 49384.97
   },
   "history": {
     "title": "2004: Hint Okyanusu'nda büyük deprem ve tsunami yaşandı",
