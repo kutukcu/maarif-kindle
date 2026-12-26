@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:28:02.175453+00:00",
+  "generated_at": "2026-12-26T19:52:13.664334+00:00",
   "date": {
     "day": 26,
     "month": 12,
@@ -16,17 +16,17 @@
     "yatsi": "18:13"
   },
   "weather": {
-    "temp_f": 36,
-    "temp_c": 2,
-    "condition": "sun",
-    "condition_code": 0,
+    "temp_f": 48,
+    "temp_c": 9,
+    "condition": "cloud",
+    "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 46,
-        "temp_c": 8
+        "temp_f": 49,
+        "temp_c": 9
       },
       {
         "day_tr": "Yarın",
@@ -39,15 +39,15 @@
         "day_tr": "Pzt",
         "condition": "rain",
         "condition_code": 63,
-        "temp_f": 42,
+        "temp_f": 43,
         "temp_c": 6
       },
       {
         "day_tr": "Sal",
         "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 43,
-        "temp_c": 6
+        "condition_code": 53,
+        "temp_f": 44,
+        "temp_c": 7
       },
       {
         "day_tr": "Çar",
@@ -60,15 +60,15 @@
         "day_tr": "Per",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 42,
-        "temp_c": 6
+        "temp_f": 44,
+        "temp_c": 7
       }
     ]
   },
   "finance": {
     "usd_try": 51.604,
     "gold_usd": 3636.98999,
-    "btc_usd": 49384.97
+    "btc_usd": 49457.6
   },
   "history": {
     "title": "2004: Hint Okyanusu'nda büyük deprem ve tsunami yaşandı",
