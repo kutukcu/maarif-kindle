@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:14:30.273449+00:00",
+  "generated_at": "2026-12-27T21:47:22.920952+00:00",
   "date": {
     "day": 27,
     "month": 12,
@@ -16,22 +16,22 @@
     "yatsi": "18:14"
   },
   "weather": {
-    "temp_f": 43,
-    "temp_c": 6,
+    "temp_f": 41,
+    "temp_c": 5,
     "condition": "cloud",
     "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 46,
-        "temp_c": 8
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 45,
+        "temp_c": 7
       },
       {
         "day_tr": "Yarın",
-        "condition": "rain",
-        "condition_code": 63,
+        "condition": "snow",
+        "condition_code": 71,
         "temp_f": 44,
         "temp_c": 7
       },
@@ -46,29 +46,29 @@
         "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 43,
-        "temp_c": 6
+        "temp_f": 44,
+        "temp_c": 7
       },
       {
         "day_tr": "Per",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
-        "temp_c": 8
+        "temp_f": 45,
+        "temp_c": 7
       },
       {
         "day_tr": "Cum",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 45,
-        "temp_c": 7
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 47,
+        "temp_c": 8
       }
     ]
   },
   "finance": {
     "usd_try": 51.604,
     "gold_usd": 3636.98999,
-    "btc_usd": 49874.45
+    "btc_usd": 49512.97
   },
   "history": {
     "title": "1949: Hollanda Endonezya'yı tanıdı",
