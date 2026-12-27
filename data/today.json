@@ -1,51 +1,44 @@
 {
-  "generated_at": "2026-12-27T03:52:40.157762+00:00",
+  "generated_at": "2026-12-27T10:54:26.195501+00:00",
   "date": {
-    "day": 26,
+    "day": 27,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "CUMARTESİ",
-    "iso": "2026-12-26"
+    "weekday_tr": "PAZAR",
+    "iso": "2026-12-27"
   },
   "prayer_times": {
     "imsak": "05:57",
     "gunes": "07:27",
-    "ogle": "12:10",
+    "ogle": "12:11",
     "ikindi": "14:36",
-    "aksam": "16:53",
-    "yatsi": "18:13"
+    "aksam": "16:54",
+    "yatsi": "18:14"
   },
   "weather": {
-    "temp_f": 35,
-    "temp_c": 2,
+    "temp_f": 30,
+    "temp_c": -1,
     "condition": "cloud",
     "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 50,
-        "temp_c": 10
+        "condition": "drizzle",
+        "condition_code": 53,
+        "temp_f": 45,
+        "temp_c": 7
       },
       {
         "day_tr": "Yarın",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 46,
-        "temp_c": 8
-      },
-      {
-        "day_tr": "Pzt",
-        "condition": "heavy_snow",
-        "condition_code": 75,
-        "temp_f": 43,
+        "condition": "snow",
+        "condition_code": 71,
+        "temp_f": 42,
         "temp_c": 6
       },
       {
         "day_tr": "Sal",
         "condition": "drizzle",
-        "condition_code": 53,
+        "condition_code": 51,
         "temp_f": 45,
         "temp_c": 7
       },
@@ -53,30 +46,37 @@
         "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 44,
+        "temp_f": 45,
         "temp_c": 7
       },
       {
         "day_tr": "Per",
-        "condition": "cloud",
-        "condition_code": 3,
+        "condition": "sun",
+        "condition_code": 1,
         "temp_f": 46,
         "temp_c": 8
+      },
+      {
+        "day_tr": "Cum",
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 45,
+        "temp_c": 7
       }
     ]
   },
   "finance": {
     "usd_try": 51.604,
     "gold_usd": 3636.98999,
-    "btc_usd": 49275.75
+    "btc_usd": 49781.7
   },
   "history": {
-    "title": "2004: Hint Okyanusu'nda büyük deprem ve tsunami yaşandı",
+    "title": "1949: Hollanda Endonezya'yı tanıdı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Her şey, biz ona nasıl bakarsak bize öyle görünür.",
-    "author": "Seneca"
+    "text": "Gül düşünür, gülistan olursun. Diken düşünür, dikenlik olursun!",
+    "author": "Mevlânâ"
   }
 }
