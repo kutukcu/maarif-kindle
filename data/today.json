@@ -1,42 +1,35 @@
 {
-  "generated_at": "2026-12-28T01:53:32.323126+00:00",
+  "generated_at": "2026-12-28T09:12:14.757560+00:00",
   "date": {
-    "day": 27,
+    "day": 28,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "PAZAR",
-    "iso": "2026-12-27"
+    "weekday_tr": "PAZARTESİ",
+    "iso": "2026-12-28"
   },
   "prayer_times": {
-    "imsak": "05:57",
+    "imsak": "05:58",
     "gunes": "07:27",
     "ogle": "12:11",
-    "ikindi": "14:36",
-    "aksam": "16:54",
-    "yatsi": "18:14"
+    "ikindi": "14:37",
+    "aksam": "16:55",
+    "yatsi": "18:15"
   },
   "weather": {
     "temp_f": 40,
     "temp_c": 4,
-    "condition": "cloud",
-    "condition_code": 3,
+    "condition": "drizzle",
+    "condition_code": 53,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "drizzle",
-        "condition_code": 51,
+        "condition": "rain",
+        "condition_code": 63,
         "temp_f": 45,
         "temp_c": 7
       },
       {
         "day_tr": "Yarın",
-        "condition": "rain",
-        "condition_code": 63,
-        "temp_f": 44,
-        "temp_c": 7
-      },
-      {
-        "day_tr": "Sal",
         "condition": "drizzle",
         "condition_code": 51,
         "temp_f": 45,
@@ -52,12 +45,19 @@
       {
         "day_tr": "Per",
         "condition": "sun",
-        "condition_code": 1,
-        "temp_f": 47,
+        "condition_code": 0,
+        "temp_f": 46,
         "temp_c": 8
       },
       {
         "day_tr": "Cum",
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 47,
+        "temp_c": 8
+      },
+      {
+        "day_tr": "Cmt",
         "condition": "cloud",
         "condition_code": 3,
         "temp_f": 47,
@@ -67,16 +67,16 @@
   },
   "finance": {
     "usd_try": 51.604,
-    "gold_usd": 3612.659912,
-    "btc_usd": 48732.48
+    "gold_usd": 3600.719971,
+    "btc_usd": 48125.16
   },
   "history": {
-    "title": "1949: Hollanda Endonezya'yı tanıdı",
+    "title": "1895: Lumière Kardeşler ilk film gösterimini yaptı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Gül düşünür, gülistan olursun. Diken düşünür, dikenlik olursun!",
-    "author": "Mevlânâ"
+    "text": "İhtiyatlı insan nadiren hata işler.",
+    "author": "Konfüçyüs"
   }
 }
