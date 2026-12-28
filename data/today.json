@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:12:14.757560+00:00",
+  "generated_at": "2026-12-28T20:31:58.478370+00:00",
   "date": {
     "day": 28,
     "month": 12,
@@ -16,36 +16,36 @@
     "yatsi": "18:15"
   },
   "weather": {
-    "temp_f": 40,
-    "temp_c": 4,
-    "condition": "drizzle",
-    "condition_code": 53,
+    "temp_f": 43,
+    "temp_c": 6,
+    "condition": "rain",
+    "condition_code": 63,
     "forecast": [
       {
         "day_tr": "Bugün",
         "condition": "rain",
         "condition_code": 63,
-        "temp_f": 45,
+        "temp_f": 44,
         "temp_c": 7
       },
       {
         "day_tr": "Yarın",
         "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 45,
-        "temp_c": 7
+        "condition_code": 55,
+        "temp_f": 46,
+        "temp_c": 8
       },
       {
         "day_tr": "Çar",
         "condition": "drizzle",
         "condition_code": 51,
-        "temp_f": 43,
-        "temp_c": 6
+        "temp_f": 44,
+        "temp_c": 7
       },
       {
         "day_tr": "Per",
-        "condition": "sun",
-        "condition_code": 0,
+        "condition": "cloud",
+        "condition_code": 3,
         "temp_f": 46,
         "temp_c": 8
       },
@@ -53,22 +53,22 @@
         "day_tr": "Cum",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
-        "temp_c": 8
+        "temp_f": 45,
+        "temp_c": 7
       },
       {
         "day_tr": "Cmt",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 47,
-        "temp_c": 8
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 45,
+        "temp_c": 7
       }
     ]
   },
   "finance": {
-    "usd_try": 51.604,
-    "gold_usd": 3600.719971,
-    "btc_usd": 48125.16
+    "usd_try": 51.648,
+    "gold_usd": 3591.120117,
+    "btc_usd": 48583.45
   },
   "history": {
     "title": "1895: Lumière Kardeşler ilk film gösterimini yaptı",
