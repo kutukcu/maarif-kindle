@@ -1,42 +1,35 @@
 {
-  "generated_at": "2026-12-29T03:23:47.663946+00:00",
+  "generated_at": "2026-12-29T11:55:48.228946+00:00",
   "date": {
-    "day": 28,
+    "day": 29,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "PAZARTESİ",
-    "iso": "2026-12-28"
+    "weekday_tr": "SALI",
+    "iso": "2026-12-29"
   },
   "prayer_times": {
     "imsak": "05:58",
-    "gunes": "07:27",
-    "ogle": "12:11",
+    "gunes": "07:28",
+    "ogle": "12:12",
     "ikindi": "14:37",
-    "aksam": "16:55",
+    "aksam": "16:56",
     "yatsi": "18:15"
   },
   "weather": {
-    "temp_f": 40,
+    "temp_f": 39,
     "temp_c": 4,
-    "condition": "cloud",
-    "condition_code": 3,
+    "condition": "sun",
+    "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "rain",
-        "condition_code": 63,
-        "temp_f": 44,
-        "temp_c": 7
-      },
-      {
-        "day_tr": "Yarın",
         "condition": "drizzle",
         "condition_code": 53,
         "temp_f": 46,
         "temp_c": 8
       },
       {
-        "day_tr": "Çar",
+        "day_tr": "Yarın",
         "condition": "drizzle",
         "condition_code": 55,
         "temp_f": 45,
@@ -44,8 +37,8 @@
       },
       {
         "day_tr": "Per",
-        "condition": "sun",
-        "condition_code": 0,
+        "condition": "cloud",
+        "condition_code": 3,
         "temp_f": 46,
         "temp_c": 8
       },
@@ -59,24 +52,31 @@
       {
         "day_tr": "Cmt",
         "condition": "drizzle",
+        "condition_code": 53,
+        "temp_f": 44,
+        "temp_c": 7
+      },
+      {
+        "day_tr": "Paz",
+        "condition": "drizzle",
         "condition_code": 51,
-        "temp_f": 43,
-        "temp_c": 6
+        "temp_f": 44,
+        "temp_c": 7
       }
     ]
   },
   "finance": {
     "usd_try": 51.648,
-    "gold_usd": 3610.149902,
-    "btc_usd": 48939.23
+    "gold_usd": 3592.040039,
+    "btc_usd": 48228.44
   },
   "history": {
-    "title": "1895: Lumière Kardeşler ilk film gösterimini yaptı",
+    "title": "1890: Wounded Knee Katliamı, ABD'de yaşandı",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "İhtiyatlı insan nadiren hata işler.",
-    "author": "Konfüçyüs"
+    "text": "Çok az şeye sahip olan değil, çok şeyin özlemini çeken insan fakirdir.",
+    "author": "Seneca"
   }
 }
