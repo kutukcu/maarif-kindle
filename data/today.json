@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-30T01:06:02.837044+00:00",
+  "generated_at": "2026-12-30T08:54:12.779577+00:00",
   "date": {
-    "day": 29,
+    "day": 30,
     "month": 12,
     "month_tr": "ARALIK",
-    "weekday_tr": "SALI",
-    "iso": "2026-12-29"
+    "weekday_tr": "ÇARŞAMBA",
+    "iso": "2026-12-30"
   },
   "prayer_times": {
     "imsak": "05:58",
     "gunes": "07:28",
     "ogle": "12:12",
-    "ikindi": "14:37",
+    "ikindi": "14:38",
     "aksam": "16:56",
-    "yatsi": "18:15"
+    "yatsi": "18:16"
   },
   "weather": {
-    "temp_f": 41,
-    "temp_c": 5,
-    "condition": "cloud",
-    "condition_code": 3,
+    "temp_f": 37,
+    "temp_c": 3,
+    "condition": "cloud_sun",
+    "condition_code": 2,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "drizzle",
-        "condition_code": 53,
-        "temp_f": 47,
-        "temp_c": 8
-      },
-      {
-        "day_tr": "Yarın",
         "condition": "drizzle",
         "condition_code": 53,
         "temp_f": 43,
         "temp_c": 6
       },
       {
-        "day_tr": "Per",
-        "condition": "sun",
-        "condition_code": 1,
-        "temp_f": 45,
+        "day_tr": "Yarın",
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 44,
         "temp_c": 7
       },
       {
         "day_tr": "Cum",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
-        "temp_c": 8
+        "temp_f": 48,
+        "temp_c": 9
       },
       {
         "day_tr": "Cmt",
-        "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 44,
-        "temp_c": 7
+        "condition": "rain",
+        "condition_code": 61,
+        "temp_f": 43,
+        "temp_c": 6
       },
       {
         "day_tr": "Paz",
         "condition": "sun",
         "condition_code": 0,
+        "temp_f": 44,
+        "temp_c": 7
+      },
+      {
+        "day_tr": "Pzt",
+        "condition": "cloud",
+        "condition_code": 3,
         "temp_f": 43,
         "temp_c": 6
       }
@@ -67,16 +67,16 @@
   },
   "finance": {
     "usd_try": 51.677,
-    "gold_usd": 3535.790039,
-    "btc_usd": 47962.15
+    "gold_usd": 3557.379883,
+    "btc_usd": 48716.93
   },
   "history": {
-    "title": "1890: Wounded Knee Katliamı, ABD'de yaşandı",
+    "title": "1922: Sovyet Sosyalist Cumhuriyetler Birliği resmen kuruldu",
     "turkish": null,
     "us": null
   },
   "quote": {
-    "text": "Çok az şeye sahip olan değil, çok şeyin özlemini çeken insan fakirdir.",
-    "author": "Seneca"
+    "text": "Bilim, iyi zamanlarda servet, kötü zamanlarda bir sığınak ve yol göstericidir.",
+    "author": "Aristoteles"
   }
 }
