@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:54:12.779577+00:00",
+  "generated_at": "2026-12-30T16:45:25.673034+00:00",
   "date": {
     "day": 30,
     "month": 12,
@@ -16,8 +16,8 @@
     "yatsi": "18:16"
   },
   "weather": {
-    "temp_f": 37,
-    "temp_c": 3,
+    "temp_f": 41,
+    "temp_c": 5,
     "condition": "cloud_sun",
     "condition_code": 2,
     "forecast": [
@@ -25,7 +25,7 @@
         "day_tr": "Bugün",
         "condition": "drizzle",
         "condition_code": 53,
-        "temp_f": 43,
+        "temp_f": 42,
         "temp_c": 6
       },
       {
@@ -60,15 +60,15 @@
         "day_tr": "Pzt",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 43,
+        "temp_f": 42,
         "temp_c": 6
       }
     ]
   },
   "finance": {
-    "usd_try": 51.677,
-    "gold_usd": 3557.379883,
-    "btc_usd": 48716.93
+    "usd_try": 51.702,
+    "gold_usd": 3526.580078,
+    "btc_usd": 48670.12
   },
   "history": {
     "title": "1922: Sovyet Sosyalist Cumhuriyetler Birliği resmen kuruldu",
