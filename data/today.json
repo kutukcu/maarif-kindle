@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:33:13.321913+00:00",
+  "generated_at": "2026-12-30T01:06:02.837044+00:00",
   "date": {
     "day": 29,
     "month": 12,
@@ -11,36 +11,36 @@
     "imsak": "05:58",
     "gunes": "07:28",
     "ogle": "12:12",
-    "ikindi": "14:38",
+    "ikindi": "14:37",
     "aksam": "16:56",
     "yatsi": "18:15"
   },
   "weather": {
-    "temp_f": 45,
-    "temp_c": 7,
+    "temp_f": 41,
+    "temp_c": 5,
     "condition": "cloud",
     "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "rain",
-        "condition_code": 61,
-        "temp_f": 46,
+        "condition": "drizzle",
+        "condition_code": 53,
+        "temp_f": 47,
         "temp_c": 8
       },
       {
         "day_tr": "Yarın",
         "condition": "drizzle",
-        "condition_code": 51,
+        "condition_code": 53,
         "temp_f": 43,
         "temp_c": 6
       },
       {
         "day_tr": "Per",
-        "condition": "cloud_sun",
-        "condition_code": 2,
-        "temp_f": 46,
-        "temp_c": 8
+        "condition": "sun",
+        "condition_code": 1,
+        "temp_f": 45,
+        "temp_c": 7
       },
       {
         "day_tr": "Cum",
@@ -60,15 +60,15 @@
         "day_tr": "Paz",
         "condition": "sun",
         "condition_code": 0,
-        "temp_f": 44,
-        "temp_c": 7
+        "temp_f": 43,
+        "temp_c": 6
       }
     ]
   },
   "finance": {
     "usd_try": 51.677,
-    "gold_usd": 3541.030029,
-    "btc_usd": 47775.82
+    "gold_usd": 3535.790039,
+    "btc_usd": 47962.15
   },
   "history": {
     "title": "1890: Wounded Knee Katliamı, ABD'de yaşandı",
