@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:38:12.411055+00:00",
+  "generated_at": "2026-12-31T03:19:48.578347+00:00",
   "date": {
     "day": 30,
     "month": 12,
@@ -16,8 +16,8 @@
     "yatsi": "18:16"
   },
   "weather": {
-    "temp_f": 39,
-    "temp_c": 4,
+    "temp_f": 34,
+    "temp_c": 1,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -30,8 +30,8 @@
       },
       {
         "day_tr": "Yarın",
-        "condition": "cloud",
-        "condition_code": 3,
+        "condition": "sun",
+        "condition_code": 1,
         "temp_f": 44,
         "temp_c": 7
       },
@@ -39,27 +39,27 @@
         "day_tr": "Cum",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
+        "temp_f": 46,
         "temp_c": 8
       },
       {
         "day_tr": "Cmt",
         "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 41,
-        "temp_c": 5
+        "condition_code": 53,
+        "temp_f": 43,
+        "temp_c": 6
       },
       {
         "day_tr": "Paz",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 44,
-        "temp_c": 7
+        "condition": "sun",
+        "condition_code": 0,
+        "temp_f": 43,
+        "temp_c": 6
       },
       {
         "day_tr": "Pzt",
-        "condition": "sun",
-        "condition_code": 1,
+        "condition": "cloud",
+        "condition_code": 3,
         "temp_f": 43,
         "temp_c": 6
       }
@@ -67,8 +67,8 @@
   },
   "finance": {
     "usd_try": 51.702,
-    "gold_usd": 3526.330078,
-    "btc_usd": 49551.13
+    "gold_usd": 3565.350098,
+    "btc_usd": 50808.39
   },
   "history": {
     "title": "1922: Sovyet Sosyalist Cumhuriyetler Birliği resmen kuruldu",
