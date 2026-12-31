@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:50:40.923479+00:00",
+  "generated_at": "2026-12-31T19:23:42.428803+00:00",
   "date": {
     "day": 31,
     "month": 12,
@@ -16,8 +16,8 @@
     "yatsi": "18:17"
   },
   "weather": {
-    "temp_f": 27,
-    "temp_c": -3,
+    "temp_f": 45,
+    "temp_c": 7,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
@@ -25,8 +25,8 @@
         "day_tr": "Bugün",
         "condition": "sun",
         "condition_code": 0,
-        "temp_f": 43,
-        "temp_c": 6
+        "temp_f": 45,
+        "temp_c": 7
       },
       {
         "day_tr": "Yarın",
@@ -51,8 +51,8 @@
       },
       {
         "day_tr": "Pzt",
-        "condition": "cloud",
-        "condition_code": 3,
+        "condition": "sun",
+        "condition_code": 0,
         "temp_f": 45,
         "temp_c": 7
       },
@@ -66,9 +66,9 @@
     ]
   },
   "finance": {
-    "usd_try": 51.702,
-    "gold_usd": 3560.129883,
-    "btc_usd": 50997.56
+    "usd_try": 51.838,
+    "gold_usd": 3578.560059,
+    "btc_usd": 49188.31
   },
   "history": {
     "title": "1999: Yeltsin cumhurbaşkanlığından istifa etti",
