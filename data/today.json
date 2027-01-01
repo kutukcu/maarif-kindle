@@ -1,46 +1,39 @@
 {
-  "generated_at": "2027-01-01T01:06:45.681798+00:00",
+  "generated_at": "2027-01-01T09:09:47.607995+00:00",
   "date": {
-    "day": 31,
-    "month": 12,
-    "month_tr": "ARALIK",
-    "weekday_tr": "PERŞEMBE",
-    "iso": "2026-12-31"
+    "day": 1,
+    "month": 1,
+    "month_tr": "OCAK",
+    "weekday_tr": "CUMA",
+    "iso": "2027-01-01"
   },
   "prayer_times": {
-    "imsak": "05:58",
+    "imsak": "05:59",
     "gunes": "07:28",
-    "ogle": "12:12",
+    "ogle": "12:13",
     "ikindi": "14:39",
-    "aksam": "16:57",
+    "aksam": "16:58",
     "yatsi": "18:17"
   },
   "weather": {
-    "temp_f": 35,
-    "temp_c": 2,
+    "temp_f": 26,
+    "temp_c": -3,
     "condition": "sun",
     "condition_code": 0,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "sun",
-        "condition_code": 0,
-        "temp_f": 47,
-        "temp_c": 8
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 45,
+        "temp_c": 7
       },
       {
         "day_tr": "Yarın",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
-        "temp_c": 8
-      },
-      {
-        "day_tr": "Cmt",
-        "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 42,
-        "temp_c": 6
+        "temp_f": 41,
+        "temp_c": 5
       },
       {
         "day_tr": "Paz",
@@ -60,23 +53,30 @@
         "day_tr": "Sal",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 44,
-        "temp_c": 7
+        "temp_f": 47,
+        "temp_c": 8
+      },
+      {
+        "day_tr": "Çar",
+        "condition": "drizzle",
+        "condition_code": 53,
+        "temp_f": 49,
+        "temp_c": 9
       }
     ]
   },
   "finance": {
     "usd_try": 51.838,
     "gold_usd": 3577.629883,
-    "btc_usd": 49177.62
+    "btc_usd": 49425.68
   },
   "history": {
-    "title": "1999: Yeltsin cumhurbaşkanlığından istifa etti",
-    "turkish": null,
-    "us": null
+    "title": "Yılbaşı / Amerika'da Yeni Yıl",
+    "turkish": "Yılbaşı",
+    "us": "Amerika'da Yeni Yıl (Resmi Tatil)"
   },
   "quote": {
-    "text": "Sabır, demir kalkandır.",
-    "author": "Mevlânâ"
+    "text": "En yüce servet ilimdir.",
+    "author": "Hacı Bektaş-ı Veli"
   }
 }
