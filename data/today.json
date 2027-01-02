@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:08:12.507685+00:00",
+  "generated_at": "2027-01-02T04:30:19.144506+00:00",
   "date": {
     "day": 1,
     "month": 1,
@@ -11,15 +11,15 @@
     "imsak": "05:59",
     "gunes": "07:28",
     "ogle": "12:13",
-    "ikindi": "14:40",
+    "ikindi": "14:39",
     "aksam": "16:58",
     "yatsi": "18:17"
   },
   "weather": {
-    "temp_f": 40,
+    "temp_f": 39,
     "temp_c": 4,
-    "condition": "sun",
-    "condition_code": 0,
+    "condition": "cloud",
+    "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
@@ -30,17 +30,17 @@
       },
       {
         "day_tr": "Yarın",
-        "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 41,
-        "temp_c": 5
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 40,
+        "temp_c": 4
       },
       {
         "day_tr": "Paz",
         "condition": "sun",
         "condition_code": 0,
-        "temp_f": 43,
-        "temp_c": 6
+        "temp_f": 41,
+        "temp_c": 5
       },
       {
         "day_tr": "Pzt",
@@ -53,22 +53,22 @@
         "day_tr": "Sal",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 47,
+        "temp_f": 46,
         "temp_c": 8
       },
       {
         "day_tr": "Çar",
-        "condition": "drizzle",
-        "condition_code": 51,
-        "temp_f": 43,
-        "temp_c": 6
+        "condition": "cloud",
+        "condition_code": 3,
+        "temp_f": 48,
+        "temp_c": 9
       }
     ]
   },
   "finance": {
     "usd_try": 51.838,
     "gold_usd": 3577.629883,
-    "btc_usd": 47330.99
+    "btc_usd": 47098.4
   },
   "history": {
     "title": "Yılbaşı / Amerika'da Yeni Yıl",
