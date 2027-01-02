@@ -1,42 +1,35 @@
 {
-  "generated_at": "2027-01-02T04:30:19.144506+00:00",
+  "generated_at": "2027-01-02T11:53:56.459519+00:00",
   "date": {
-    "day": 1,
+    "day": 2,
     "month": 1,
     "month_tr": "OCAK",
-    "weekday_tr": "CUMA",
-    "iso": "2027-01-01"
+    "weekday_tr": "CUMARTESİ",
+    "iso": "2027-01-02"
   },
   "prayer_times": {
     "imsak": "05:59",
     "gunes": "07:28",
     "ogle": "12:13",
-    "ikindi": "14:39",
-    "aksam": "16:58",
-    "yatsi": "18:17"
+    "ikindi": "14:40",
+    "aksam": "16:59",
+    "yatsi": "18:18"
   },
   "weather": {
-    "temp_f": 39,
+    "temp_f": 40,
     "temp_c": 4,
     "condition": "cloud",
     "condition_code": 3,
     "forecast": [
       {
         "day_tr": "Bugün",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 48,
-        "temp_c": 9
+        "condition": "drizzle",
+        "condition_code": 51,
+        "temp_f": 42,
+        "temp_c": 6
       },
       {
         "day_tr": "Yarın",
-        "condition": "cloud",
-        "condition_code": 3,
-        "temp_f": 40,
-        "temp_c": 4
-      },
-      {
-        "day_tr": "Paz",
         "condition": "sun",
         "condition_code": 0,
         "temp_f": 41,
@@ -60,23 +53,30 @@
         "day_tr": "Çar",
         "condition": "cloud",
         "condition_code": 3,
-        "temp_f": 48,
-        "temp_c": 9
+        "temp_f": 47,
+        "temp_c": 8
+      },
+      {
+        "day_tr": "Per",
+        "condition": "drizzle",
+        "condition_code": 53,
+        "temp_f": 45,
+        "temp_c": 7
       }
     ]
   },
   "finance": {
     "usd_try": 51.838,
     "gold_usd": 3577.629883,
-    "btc_usd": 47098.4
+    "btc_usd": 47092.37
   },
   "history": {
-    "title": "Yılbaşı / Amerika'da Yeni Yıl",
-    "turkish": "Yılbaşı",
-    "us": "Amerika'da Yeni Yıl (Resmi Tatil)"
+    "title": "1942: Manila, Japon kuvvetlerince işgal edildi",
+    "turkish": null,
+    "us": null
   },
   "quote": {
-    "text": "En yüce servet ilimdir.",
-    "author": "Hacı Bektaş-ı Veli"
+    "text": "Kendi mutluluğunuz sadece kendinize bağlıdır.",
+    "author": "Marcus Aurelius"
   }
 }
